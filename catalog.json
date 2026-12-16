@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "repository": "LanDeQi-d/easy-mc-mods",
+  "release": "v0.3.0",
+  "published": "2026-12-16",
+  "entries": [
+    {
+      "id": "friend-forge-1201",
+      "name": "easy MC Friend",
+      "version": "0.3.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "游戏内设置、API 聊天、自主伙伴、3D 皮肤外层与首次入服教程。",
+      "requires": [],
+      "warning": "需要 Forge 47.4.x、Java 17；多人双方安装。自定义皮肤暂仅本机显示。",
+      "type": "mod",
+      "symbol": "✦",
+      "filename": "easy-mc-friend-0.3.0-forge-mc1.20.1.jar",
+      "size": 72491,
+      "sha256": "7fd04a0f9d47016e77af7782280b8bdaeea5cce36794302510911c2fd84b4d03",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-mc-friend-0.3.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-01",
+      "name": "01 · 杯盏博弈",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "隐藏浓度、选杯与道具博弈，由你的 API 伙伴做决策。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "需要先在游戏中配置模型 API。",
+      "type": "mod",
+      "symbol": "♧",
+      "filename": "easy-friend-01-0.1.0-forge-mc1.20.1.jar",
+      "size": 8988,
+      "sha256": "ca5abc61c5afca3133af5b5df42cd3f45470fc5af5730d84ac322074a62218c5",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-01-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-02",
+      "name": "02 · TaCZ 单挑",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "使用真实 TaCZ 枪械和弹药，与伙伴进行虚拟生命单挑。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "还需自行安装 TaCZ 1.1.4 或兼容版；本应用不分发 TaCZ。",
+      "type": "mod",
+      "symbol": "⌖",
+      "filename": "easy-friend-02-0.1.0-forge-mc1.20.1.jar",
+      "size": 8090,
+      "sha256": "be2b3ba1964c445fba27df5ea887086f2120a3a8ac65e6bfe145c658e0846de8",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-02-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-03",
+      "name": "03 · 25 辆车与竞速",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "25 款现实型号名称的方块风格车辆，支持驾驶、乘坐与自定赛点竞速。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "原创方块建模，不是现实汽车的高精度授权模型。",
+      "type": "mod",
+      "symbol": "▱",
+      "filename": "easy-friend-03-0.1.0-forge-mc1.20.1.jar",
+      "size": 27042,
+      "sha256": "6b71e62f0514ceeb9773272fd03fd3532ed3ab51669008e093da6cc81c5c07d5",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-03-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-04",
+      "name": "04 · 配套物理",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "掉落物弹跳、水中浮力与方块碎屑；与独立光影 ZIP 分开安装。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "不包含 Iris，不是完整刚体/破坏物理引擎。",
+      "type": "mod",
+      "symbol": "◈",
+      "filename": "easy-friend-04-0.1.0-forge-mc1.20.1.jar",
+      "size": 5499,
+      "sha256": "bf0b7bfed7a1642727982bec5e32a52c8c81d5abb3bd292f12226009795184cb",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-04-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-05",
+      "name": "05 · 动作优化",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "原创呼吸、行走反摆、持枪瞄准、食用与乘车动作。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "不包含基岩 A&S 的模型、代码或动画资源。",
+      "type": "mod",
+      "symbol": "↝",
+      "filename": "easy-friend-05-0.1.0-forge-mc1.20.1.jar",
+      "size": 4911,
+      "sha256": "8931cd8b55a0288eed69fd12ef2f12ce4fec046c61d7449841fb43b13b61392e",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-05-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-iris-04",
+      "name": "04 · Iris 光影包",
+      "version": "0.1.0",
+      "minecraft": [
+        "*"
+      ],
+      "loader": "Iris",
+      "description": "原创阴影、水面屏幕空间反射、环境遮蔽、雾与调色。",
+      "requires": [],
+      "warning": "放 shaderpacks，需另装匹配的 Iris/Sodium。官方 Iris 不支持 Forge；不保证所有版本与显卡。",
+      "type": "shader",
+      "symbol": "☀",
+      "filename": "easy-friend-04-Iris-0.1.0.zip",
+      "size": 11214,
+      "sha256": "0041f568322be4270362d3cee0f99c95aef00bc22ca4396f6f3e08b4eeeb8b1b",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-04-Iris-0.1.0.zip"
+    },
+    {
+      "id": "friend-fabric-1-20-1",
+      "name": "MC Friend · Fabric 1.20.1",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Fabric",
+      "description": "此前的基础版：本机玩家外观同伴、API 聊天与跟随。",
+      "requires": [],
+      "warning": "需 Fabric Loader / Fabric API。没有 Forge 0.3 的实体扩展；不能与 Forge 混装。",
+      "type": "mod",
+      "symbol": "✧",
+      "filename": "easy-mc-friend-0.1.0-fabric-mc1.20.1.jar",
+      "size": 28935,
+      "sha256": "b9cf6f8444ab80edcf815d7358ed46cc6ec3635d806fd0373f3f9cb6d4c719fc",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-mc-friend-0.1.0-fabric-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-fabric-1-21-1",
+      "name": "MC Friend · Fabric 1.21.1",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": "Fabric",
+      "description": "此前的基础版：本机玩家外观同伴、API 聊天与跟随。",
+      "requires": [],
+      "warning": "需 Fabric Loader / Fabric API。没有 Forge 0.3 的实体扩展；不能与 Forge 混装。",
+      "type": "mod",
+      "symbol": "✧",
+      "filename": "easy-mc-friend-0.1.0-fabric-mc1.21.1.jar",
+      "size": 28841,
+      "sha256": "393c0a8845d0e9a450179bff08bad471e4f09ec4079cf226c256efb1d1527cd4",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-mc-friend-0.1.0-fabric-mc1.21.1.jar"
+    },
+    {
+      "id": "friend-fabric-26-1",
+      "name": "MC Friend · Fabric 26.1",
+      "version": "0.1.0",
+      "minecraft": [
+        "26.1"
+      ],
+      "loader": "Fabric",
+      "description": "此前的基础版：本机玩家外观同伴、API 聊天与跟随。",
+      "requires": [],
+      "warning": "需 Fabric Loader / Fabric API。没有 Forge 0.3 的实体扩展；不能与 Forge 混装。",
+      "type": "mod",
+      "symbol": "✧",
+      "filename": "easy-mc-friend-0.1.0-fabric-mc26.1.jar",
+      "size": 29261,
+      "sha256": "06ffe49475dd37cac1a94502ef2f349d83de1ee4fec9c8c6b32c850632106199",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-mc-friend-0.1.0-fabric-mc26.1.jar"
+    },
+    {
+      "id": "friend-fabric-26-2",
+      "name": "MC Friend · Fabric 26.2",
+      "version": "0.1.0",
+      "minecraft": [
+        "26.2"
+      ],
+      "loader": "Fabric",
+      "description": "此前的基础版：本机玩家外观同伴、API 聊天与跟随。",
+      "requires": [],
+      "warning": "需 Fabric Loader / Fabric API。没有 Forge 0.3 的实体扩展；不能与 Forge 混装。",
+      "type": "mod",
+      "symbol": "✧",
+      "filename": "easy-mc-friend-0.1.0-fabric-mc26.2.jar",
+      "size": 29294,
+      "sha256": "7b757664acf80cecceee1bdb5939278bfba6cabdd7ea15d9038117d0c50d4588",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-mc-friend-0.1.0-fabric-mc26.2.jar"
+    },
+    {
+      "id": "friend-fabric-26-3",
+      "name": "MC Friend · Fabric 26.3",
+      "version": "0.1.0",
+      "minecraft": [
+        "26.3"
+      ],
+      "loader": "Fabric",
+      "description": "此前的基础版：本机玩家外观同伴、API 聊天与跟随。",
+      "requires": [],
+      "warning": "需 Fabric Loader / Fabric API。没有 Forge 0.3 的实体扩展；不能与 Forge 混装。",
+      "type": "mod",
+      "symbol": "✧",
+      "filename": "easy-mc-friend-0.1.0-fabric-mc26.3.jar",
+      "size": 29294,
+      "sha256": "1b91af12c0dac508e8b166cccacd8746ded894199693c983b93159d63e93c570",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-mc-friend-0.1.0-fabric-mc26.3.jar"
+    }
+  ]
+}

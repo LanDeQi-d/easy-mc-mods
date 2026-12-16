@@ -1,0 +1,12 @@
+7fd04a0f9d47016e77af7782280b8bdaeea5cce36794302510911c2fd84b4d03  easy-mc-friend-0.3.0-forge-mc1.20.1.jar
+ca5abc61c5afca3133af5b5df42cd3f45470fc5af5730d84ac322074a62218c5  easy-friend-01-0.1.0-forge-mc1.20.1.jar
+be2b3ba1964c445fba27df5ea887086f2120a3a8ac65e6bfe145c658e0846de8  easy-friend-02-0.1.0-forge-mc1.20.1.jar
+6b71e62f0514ceeb9773272fd03fd3532ed3ab51669008e093da6cc81c5c07d5  easy-friend-03-0.1.0-forge-mc1.20.1.jar
+bf0b7bfed7a1642727982bec5e32a52c8c81d5abb3bd292f12226009795184cb  easy-friend-04-0.1.0-forge-mc1.20.1.jar
+8931cd8b55a0288eed69fd12ef2f12ce4fec046c61d7449841fb43b13b61392e  easy-friend-05-0.1.0-forge-mc1.20.1.jar
+0041f568322be4270362d3cee0f99c95aef00bc22ca4396f6f3e08b4eeeb8b1b  easy-friend-04-Iris-0.1.0.zip
+b9cf6f8444ab80edcf815d7358ed46cc6ec3635d806fd0373f3f9cb6d4c719fc  easy-mc-friend-0.1.0-fabric-mc1.20.1.jar
+393c0a8845d0e9a450179bff08bad471e4f09ec4079cf226c256efb1d1527cd4  easy-mc-friend-0.1.0-fabric-mc1.21.1.jar
+06ffe49475dd37cac1a94502ef2f349d83de1ee4fec9c8c6b32c850632106199  easy-mc-friend-0.1.0-fabric-mc26.1.jar
+7b757664acf80cecceee1bdb5939278bfba6cabdd7ea15d9038117d0c50d4588  easy-mc-friend-0.1.0-fabric-mc26.2.jar
+1b91af12c0dac508e8b166cccacd8746ded894199693c983b93159d63e93c570  easy-mc-friend-0.1.0-fabric-mc26.3.jar
