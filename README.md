@@ -1,11 +1,11 @@
-# easy MC Friend 0.3.1 · Forge 1.20.1
+# easy MC Friend 0.3.2 · Forge 1.20.1
 
 这是在原有同伴基础上实现的可运行扩展首版，不是对所有整合包的完整自动化承诺。最终文件在项目的 `交付更新` 目录。
 
 ## 安装
 
 1. 使用 Minecraft Java **1.20.1 + Forge 47.4.x + Java 17**。
-2. 删除实例中旧的 easy MC Friend 主模组，换成 `easy-mc-friend-0.3.1-forge-mc1.20.1.jar`。保留 `config/easy-mc-friend`，不会清除设置。
+2. 删除实例中旧的 easy MC Friend 主模组，换成 `easy-mc-friend-0.3.2-forge-mc1.20.1.jar`。保留 `config/easy-mc-friend`，不会清除设置。
 3. 把需要的 01～08 扩展 JAR 放入 `mods`。扩展依赖本主模组；02 还必须自行安装 TaCZ 1.1.4 或兼容版本。多人服务器与客户端应安装一致的主模组和扩展。
 4. **04 光影 ZIP 放 `shaderpacks`，不要放 `mods`，不要解压后多套一层文件夹。** 在 Iris 光影菜单选择本包。官方 Iris 不支持 Forge；需要按加载器选独立实例或兼容的 Forge 渲染方案。ZIP 不会把 Forge 变成 Fabric。第三方渲染器与第三方光影均不捆绑。
 5. 已存在的 Fabric 五个版本是此前的基础版，未获得这次 Forge 实体扩展；不能把 Forge JAR 放进 Fabric。
@@ -144,3 +144,37 @@ Better MC BMC4 有 Forge 1.20.1 发行版；Better MC 的其他版本可能是 N
 ## 下载
 
 从本仓库 Releases 获取 JAR / ZIP，或使用 easy 官网提供的 easy MC mod 下载器。
+
+
+## 主模组 0.3.2 · 新增 API 服务
+
+发行目录 v0.3.3，本次主模组版本为 0.3.2。适用于 Minecraft Java 1.20.1、Forge 47.4.x、Java 17。
+
+## 更新与使用
+
+删除旧版 easy MC Friend 主模组 JAR，放入本次 JAR；保留 config/easy-mc-friend 和已有扩展。不要同时安装两个版本的主模组。多人双方使用相同模组版本。
+
+进入 `/friend setting`，在“模型”页选择服务商，自动填写 Base URL，填写你自己的 API Key，再获取模型并选择，也可手动填写模型 ID。切换服务商后请使用对应账号的 Key，不使用 ChatGPT 等聊天订阅代替 API 余额。
+
+| 服务 | 默认 API Base URL |
+|---|---|
+| Kimi | https://api.moonshot.cn/v1 |
+| NVIDIA | https://integrate.api.nvidia.com/v1 |
+| 小米 MiMo | https://api.xiaomimimo.com/v1 |
+| 豆包 / 火山方舟 | https://ark.cn-beijing.volces.com/api/v3 |
+| Gemini | https://generativelanguage.googleapis.com/v1beta/openai |
+| Manus v2 | https://api.manus.ai/v2 |
+
+保留 DeepSeek、OpenAI 和自定义兼容服务。地址均可编辑，模型读取实际账号权限，不用固定的假模型列表代替。豆包也可填写控制台提供的 ep- 推理接入点 ID。无法读取模型列表时，可以手动填写已开通模型。
+
+Manus 使用独立的官方 v2 任务 API：连接测试读取任务列表权限，模型框选择的是 standard、lite、max、flex 等官方任务档位。每次回复创建一项私有云端任务，发送本次提示词和有限对话上下文、轮询完成结果；等待确认、失败或超时会明确停止等待。取消时会尝试调用 task.stop；网络故障时不能保证远程已停止，可在 Manus 任务列表核对。不会获得本机桌面控制权。云任务可能较慢并消耗积分，不自动接入账号默认连接器。单次输入过长会提示清空/缩短，而不会暗中截断提示词。
+
+密钥保留在本机原配置目录的独立密钥文件，不写入 JAR、不回显到设置页、不发送到 Minecraft 服务器。网络可达性、模型可用性和价格由供应商及用户账号决定。
+
+## 验证范围
+
+9 项 API/配置测试通过，使用真实本地 HTTP 服务验证五家兼容服务的请求、模型列表、文本数组响应、Manus 任务完成与等待、取消停止和密钥隔离。设置页通过无界面浏览器验证新增六家服务的自动填址、模型选择、保存及密钥不回显。未使用各家付费 API Key 实测账号，也未宣称本次已完成游戏内所有客户端界面验收。
+
+官方资料：[Kimi](https://github.com/MoonshotAI/kimi-cli/blob/main/docs/en/configuration/config-files.md)、[NVIDIA](https://docs.api.nvidia.com/nim/reference/llm-apis)、[MiMo](https://mimo.mi.com/docs/en-US/quick-start/summary/first-api-call)、[豆包](https://docs.volcengine.com/docs/ark/models-api?lang=zh)、[Gemini](https://ai.google.dev/gemini-api/docs/openai)、[Manus](https://open.manus.im/docs/v2/task.create)。
+
+04 物理破坏版和其他扩展可通过 easy MC mod 刷新目录下载；本次无须更换已有 01～08 的最新版。
