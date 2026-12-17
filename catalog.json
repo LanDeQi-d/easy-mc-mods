@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.0",
-  "published": "2026-12-16",
+  "release": "v0.3.1",
+  "published": "2026-12-17",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "游戏内设置、API 聊天、自主伙伴、3D 皮肤外层与首次入服教程。",
+      "description": "游戏内 API 设置、自主伙伴、教程；支持 01～08 扩展、伙伴装备与护甲显示。",
       "requires": [],
       "warning": "需要 Forge 47.4.x、Java 17；多人双方安装。自定义皮肤暂仅本机显示。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.0-forge-mc1.20.1.jar",
-      "size": 72491,
-      "sha256": "7fd04a0f9d47016e77af7782280b8bdaeea5cce36794302510911c2fd84b4d03",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-mc-friend-0.3.0-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.1-forge-mc1.20.1.jar",
+      "size": 73172,
+      "sha256": "af6ccddcaa02f8281ca53f3cf5bbf91703e1533f58e0ff86abab47b598a175bf",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.1/easy-mc-friend-0.3.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -121,6 +121,66 @@
       "size": 4911,
       "sha256": "8931cd8b55a0288eed69fd12ef2f12ce4fec046c61d7449841fb43b13b61392e",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-05-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-06",
+      "name": "06 · 战斗优化",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "剑横扫、斧重击、三叉戟突进、盾牌架势；真实耐久与冷却，伙伴可近战。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "仅攻击怪物；Z 招式、X 盾牌架势。采用原版挥手和粒子。",
+      "type": "mod",
+      "symbol": "⚔",
+      "filename": "easy-friend-06-0.1.0-forge-mc1.20.1.jar",
+      "size": 9814,
+      "sha256": "6afe742ebec884a3d321eaf99f14890093a0736f5def1185ab0dfb6e7e941dbc",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.1/easy-friend-06-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-07",
+      "name": "07 · 右键伙伴互动",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "右键管理自己的伙伴：27 格持久背包、六个装备位、任务切换与拾取。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "只允许主人近距离管理。需要 Forge 主模组 0.3.1；化学与近战按钮需 08、06。",
+      "type": "mod",
+      "symbol": "▣",
+      "filename": "easy-friend-07-0.1.0-forge-mc1.20.1.jar",
+      "size": 17919,
+      "sha256": "6e4ccedea20526a8c7d1cf13f17900bf7c1da1ccb38d0ceabcbc96c125e342e8",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.1/easy-friend-07-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-08",
+      "name": "08 · 游戏化学",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "三种可采矿石、九种配方、样品与制剂；玩家和伙伴均可使用。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "矿石仅生成在主世界新生成区块。效果是游戏抽象，不模拟真实化学。",
+      "type": "mod",
+      "symbol": "⚗",
+      "filename": "easy-friend-08-0.1.0-forge-mc1.20.1.jar",
+      "size": 35017,
+      "sha256": "0d5eb890ad71bf26a6ec6bd6fe3d462ab1bcaccb263a439e6a9f1148e1af0cad",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.1/easy-friend-08-0.1.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-iris-04",
