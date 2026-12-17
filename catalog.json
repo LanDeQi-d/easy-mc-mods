@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.1",
+  "release": "v0.3.2",
   "published": "2026-12-17",
   "entries": [
     {
@@ -84,23 +84,23 @@
     },
     {
       "id": "friend-extension-04",
-      "name": "04 · 配套物理",
-      "version": "0.1.0",
+      "name": "04 · 物理破坏",
+      "version": "0.2.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "掉落物弹跳、水中浮力与方块碎屑；与独立光影 ZIP 分开安装。",
+      "description": "挖掘、爆炸产生有重力、旋转、弹跳和地形碰撞的实体碎块；可选局部支撑坍塌，保留掉落物弹跳与浮力。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "不包含 Iris，不是完整刚体/破坏物理引擎。",
+      "warning": "Forge 1.20.1。替换旧 04，保留主模组。坍塌默认关闭，collapse on 开启后会实际破坏无支撑的白名单方块；不包含光影加载器。",
       "type": "mod",
       "symbol": "◈",
-      "filename": "easy-friend-04-0.1.0-forge-mc1.20.1.jar",
-      "size": 5499,
-      "sha256": "bf0b7bfed7a1642727982bec5e32a52c8c81d5abb3bd292f12226009795184cb",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-04-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-04-0.2.0-forge-mc1.20.1.jar",
+      "size": 20922,
+      "sha256": "657985bd27bd52e802892b14e7a0a5aae52935504cdb6518f3ae646d5cb799f2",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.2/easy-friend-04-0.2.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-05",
