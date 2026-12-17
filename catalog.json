@@ -1,31 +1,31 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.3",
+  "release": "v0.3.4",
   "published": "2026-12-17",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
       "description": "API 伙伴：DeepSeek、OpenAI、Kimi、NVIDIA、MiMo、豆包、Gemini、自定义兼容服务及 Manus v2 任务适配；兼容 01～08 扩展。",
       "requires": [],
-      "warning": "Forge 1.20.1 / Java 17。替换旧主模组；保留配置。Manus 使用云端任务与积分，非即时聊天；未用各家付费账号实测。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。Forge 1.20.1 / Java 17。替换旧主模组；保留配置。Manus 使用云端任务与积分，非即时聊天；未用各家付费账号实测。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.2-forge-mc1.20.1.jar",
+      "filename": "easy-mc-friend-0.3.3-forge-mc1.20.1.jar",
       "size": 80195,
-      "sha256": "6df684bd1059b93586ba29dae81901618ce3521f7fee86a055284dde4b712806",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.3/easy-mc-friend-0.3.2-forge-mc1.20.1.jar"
+      "sha256": "10fb5f469d74154c983897b57b2557ac9727da8173b0c7721d1ecdf530119ef1",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-mc-friend-0.3.3-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
       "name": "01 · 杯盏博弈",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minecraft": [
         "1.20.1"
       ],
@@ -34,18 +34,18 @@
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "需要先在游戏中配置模型 API。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。需要先在游戏中配置模型 API。",
       "type": "mod",
       "symbol": "♧",
-      "filename": "easy-friend-01-0.1.0-forge-mc1.20.1.jar",
-      "size": 8988,
-      "sha256": "ca5abc61c5afca3133af5b5df42cd3f45470fc5af5730d84ac322074a62218c5",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-01-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-01-0.1.1-forge-mc1.20.1.jar",
+      "size": 8987,
+      "sha256": "354160af56d08c9365d6b4625a660c2fbfa9487c8f1362b26082bbfaa412592d",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-01-0.1.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-02",
       "name": "02 · TaCZ 单挑",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minecraft": [
         "1.20.1"
       ],
@@ -54,18 +54,18 @@
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "还需自行安装 TaCZ 1.1.4 或兼容版；本应用不分发 TaCZ。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。还需自行安装 TaCZ 1.1.4 或兼容版；本应用不分发 TaCZ。",
       "type": "mod",
       "symbol": "⌖",
-      "filename": "easy-friend-02-0.1.0-forge-mc1.20.1.jar",
-      "size": 8090,
-      "sha256": "be2b3ba1964c445fba27df5ea887086f2120a3a8ac65e6bfe145c658e0846de8",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-02-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-02-0.1.1-forge-mc1.20.1.jar",
+      "size": 8012,
+      "sha256": "5c25c35d3f7958cbf0250cbf2f5a7c719fabdae2b5e26793edae09078281b91b",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-02-0.1.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-03",
       "name": "03 · 25 辆车与竞速",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minecraft": [
         "1.20.1"
       ],
@@ -74,18 +74,18 @@
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "原创方块建模，不是现实汽车的高精度授权模型。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。原创方块建模，不是现实汽车的高精度授权模型。",
       "type": "mod",
       "symbol": "▱",
-      "filename": "easy-friend-03-0.1.0-forge-mc1.20.1.jar",
-      "size": 27042,
-      "sha256": "6b71e62f0514ceeb9773272fd03fd3532ed3ab51669008e093da6cc81c5c07d5",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-03-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-03-0.1.1-forge-mc1.20.1.jar",
+      "size": 27018,
+      "sha256": "c1b853ea0d5233fe02a031ece9f8200b23e407be74a657e04e7f0f0302b7246a",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-03-0.1.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-04",
       "name": "04 · 物理破坏",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minecraft": [
         "1.20.1"
       ],
@@ -94,18 +94,18 @@
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "Forge 1.20.1。替换旧 04，保留主模组。坍塌默认关闭，collapse on 开启后会实际破坏无支撑的白名单方块；不包含光影加载器。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。Forge 1.20.1。替换旧 04，保留主模组。坍塌默认关闭，collapse on 开启后会实际破坏无支撑的白名单方块；不包含光影加载器。",
       "type": "mod",
       "symbol": "◈",
-      "filename": "easy-friend-04-0.2.0-forge-mc1.20.1.jar",
+      "filename": "easy-friend-04-0.2.1-forge-mc1.20.1.jar",
       "size": 20922,
-      "sha256": "657985bd27bd52e802892b14e7a0a5aae52935504cdb6518f3ae646d5cb799f2",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.2/easy-friend-04-0.2.0-forge-mc1.20.1.jar"
+      "sha256": "dca585b00e0418d9088c67ba2bdd43e87ebb5b9acef4fab4cc1b1d1ee25388e7",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-04-0.2.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-05",
       "name": "05 · 动作优化",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minecraft": [
         "1.20.1"
       ],
@@ -114,18 +114,18 @@
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "不包含基岩 A&S 的模型、代码或动画资源。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。不包含基岩 A&S 的模型、代码或动画资源。",
       "type": "mod",
       "symbol": "↝",
-      "filename": "easy-friend-05-0.1.0-forge-mc1.20.1.jar",
-      "size": 4911,
-      "sha256": "8931cd8b55a0288eed69fd12ef2f12ce4fec046c61d7449841fb43b13b61392e",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-friend-05-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-05-0.1.1-forge-mc1.20.1.jar",
+      "size": 4894,
+      "sha256": "3219833beb264879ed3ed445498407069a7a3c7e618ba89966f71d9f51b1e1c8",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-05-0.1.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-06",
       "name": "06 · 战斗优化",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minecraft": [
         "1.20.1"
       ],
@@ -134,18 +134,18 @@
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "仅攻击怪物；Z 招式、X 盾牌架势。采用原版挥手和粒子。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。仅攻击怪物；Z 招式、X 盾牌架势。采用原版挥手和粒子。",
       "type": "mod",
       "symbol": "⚔",
-      "filename": "easy-friend-06-0.1.0-forge-mc1.20.1.jar",
-      "size": 9814,
-      "sha256": "6afe742ebec884a3d321eaf99f14890093a0736f5def1185ab0dfb6e7e941dbc",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.1/easy-friend-06-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-06-0.1.1-forge-mc1.20.1.jar",
+      "size": 9727,
+      "sha256": "53e741c94b140cbeff6b0c27f5635a3359d66cd0954d9eea88463518e663dd30",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-06-0.1.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-07",
       "name": "07 · 右键伙伴互动",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minecraft": [
         "1.20.1"
       ],
@@ -154,18 +154,18 @@
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "只允许主人近距离管理。需要 Forge 主模组 0.3.1；化学与近战按钮需 08、06。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。只允许主人近距离管理。需要 Forge 主模组 0.3.1；化学与近战按钮需 08、06。",
       "type": "mod",
       "symbol": "▣",
-      "filename": "easy-friend-07-0.1.0-forge-mc1.20.1.jar",
-      "size": 17919,
-      "sha256": "6e4ccedea20526a8c7d1cf13f17900bf7c1da1ccb38d0ceabcbc96c125e342e8",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.1/easy-friend-07-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-07-0.1.1-forge-mc1.20.1.jar",
+      "size": 17851,
+      "sha256": "d4ac2e972967186c102d8947925a9a1d22c9626c27356c758a347413a87345c9",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-07-0.1.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-08",
       "name": "08 · 游戏化学",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minecraft": [
         "1.20.1"
       ],
@@ -174,13 +174,13 @@
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "矿石仅生成在主世界新生成区块。效果是游戏抽象，不模拟真实化学。",
+      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。矿石仅生成在主世界新生成区块。效果是游戏抽象，不模拟真实化学。",
       "type": "mod",
       "symbol": "⚗",
-      "filename": "easy-friend-08-0.1.0-forge-mc1.20.1.jar",
-      "size": 35017,
-      "sha256": "0d5eb890ad71bf26a6ec6bd6fe3d462ab1bcaccb263a439e6a9f1148e1af0cad",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.1/easy-friend-08-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-08-0.1.1-forge-mc1.20.1.jar",
+      "size": 35016,
+      "sha256": "db7ca2e059f32e1bab14f93bbe97f17e326b0892a750c8928a0add09bef0f7af",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-08-0.1.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-iris-04",

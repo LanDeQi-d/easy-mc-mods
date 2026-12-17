@@ -1,4 +1,6 @@
-# easy MC Friend 0.3.2 · Forge 1.20.1
+> **重要修复：主模组 0.3.3 与全部扩展更新了正式环境方法映射。旧版在召唤/渲染/清理时可能崩溃，请升级所有已安装的 easy MC Friend JAR。**
+
+# easy MC Friend 0.3.3 · Forge 1.20.1
 
 这是在原有同伴基础上实现的可运行扩展首版，不是对所有整合包的完整自动化承诺。最终文件在项目的 `交付更新` 目录。
 
@@ -178,3 +180,25 @@ Manus 使用独立的官方 v2 任务 API：连接测试读取任务列表权限
 官方资料：[Kimi](https://github.com/MoonshotAI/kimi-cli/blob/main/docs/en/configuration/config-files.md)、[NVIDIA](https://docs.api.nvidia.com/nim/reference/llm-apis)、[MiMo](https://mimo.mi.com/docs/en-US/quick-start/summary/first-api-call)、[豆包](https://docs.volcengine.com/docs/ark/models-api?lang=zh)、[Gemini](https://ai.google.dev/gemini-api/docs/openai)、[Manus](https://open.manus.im/docs/v2/task.create)。
 
 04 物理破坏版和其他扩展可通过 easy MC mod 刷新目录下载；本次无须更换已有 01～08 的最新版。
+
+
+## 召唤伙伴崩溃修复
+
+修复输入 `/friend spawn` 后，05 动作扩展渲染伙伴时触发 `NoSuchMethodError: Companion.isPassenger()`，以及 07 在实体清理时触发 `NoSuchMethodError: Companion.level()` 的问题。
+
+原因是扩展拆分 JAR 的重映射任务缺少主模组继承层级，部分继承自 Minecraft 的调用仍保留开发环境方法名。此前开发环境的 GameTest 不足以发现正式 JAR 的问题。本次为全部拆分 JAR 补齐重映射所需类库，并将正式 JAR 的跨模块继承引用检查加入构建检查。
+
+## 安装
+
+- 主模组升级到 **0.3.3**。
+- 01、02、03、05、06、07、08 升级到 **0.1.1**；04 升级到 **0.2.1**。
+- 使用 Forge 1.20.1 / Java 17。备份后替换旧 JAR，不同时保留两个版本；多人双方升级。
+- 保留 config/easy-mc-friend、API Key、皮肤及世界存档。本次不改动玩家数据。
+
+本次包含 9 个 JAR。建议使用 easy MC mod 刷新在线目录后下载主模组和已安装扩展。保留六家新增 API 服务以及 04 的物理破坏功能。
+
+## 验证
+
+实际正式 JAR 的 193 处跨模块继承映射检查通过、无错误；同一检查能在旧版 05 中检出包含 isPassenger 的 4 处错误。构建及 9 项 API/配置测试通过。检查覆盖已知崩溃的客户端引用与服务端清理引用，但没有将开发环境测试或静态链接检查当作完整整合包的客户端实机验收。请在 PCL 重新启动实例，进世界后使用 `/friend spawn` 验证显示、右键面板及退出世界。
+
+构建修复参考：[ForgeGradle 6 官方说明](https://docs.minecraftforge.net/en/fg-6.x/configuration/advanced/)。
