@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.7",
+  "release": "v0.3.8",
   "published": "2026-12-18",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.6",
+      "version": "0.3.8",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "远距离及跨维度 AI 伙伴：服务端观察、伙伴区块持续运行、AI 自行决定是否传送到玩家附近；保留角色台词、API 与扩展支持。",
+      "description": "本体加入1–5档伙伴智商/策略深度，安静执行动作、过滤机械播报和重复自主台词；保留远距离自主行动与AI决定TP，支持棋室扩展09。",
       "requires": [],
       "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。Forge 1.20.1 / Java 17。替换旧主模组；保留配置。Manus 使用云端任务与积分，非即时聊天；未用各家付费账号实测。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.6-forge-mc1.20.1.jar",
-      "size": 96130,
-      "sha256": "3da202fa7e8b106bb7785d7721bc195f8e62c84dde712249721da6ebf6ba29ac",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.7/easy-mc-friend-0.3.6-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.8-forge-mc1.20.1.jar",
+      "size": 99641,
+      "sha256": "971eed980b144059ea37113fd368d37e182425bc781975db1b8271b56bec06ba",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.8/easy-mc-friend-0.3.8-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -181,6 +181,26 @@
       "size": 35016,
       "sha256": "db7ca2e059f32e1bab14f93bbe97f17e326b0892a750c8928a0add09bef0f7af",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-08-0.1.1-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-09",
+      "name": "09 · 伙伴棋室",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "与真实API伙伴下跳棋、井字棋、国际象棋、中国象棋、五子棋、围棋和飞行棋。服务端校验合法走法，游戏内棋盘。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "需要本体0.3.8及模型API。围棋无死子协商、象棋无长将长捉仲裁，飞行棋采用明确列出的双人休闲规则；对局不跨重启保存。客户端和服务器均安装。",
+      "type": "mod",
+      "symbol": "棋",
+      "filename": "easy-friend-09-0.1.0-forge-mc1.20.1.jar",
+      "size": 47304,
+      "sha256": "d9dd3e3b58d010f817162654678781eb52320b178157d720a6b9c86190b967ff",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.8/easy-friend-09-0.1.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-iris-04",
