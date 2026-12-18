@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.8",
+  "release": "v0.3.9",
   "published": "2026-12-18",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.8",
+      "version": "0.3.9",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "本体加入1–5档伙伴智商/策略深度，安静执行动作、过滤机械播报和重复自主台词；保留远距离自主行动与AI决定TP，支持棋室扩展09。",
+      "description": "本体生存动作：蹲跑、真实容器取放、装备、搭建、持续挖掘、工作台合成、睡觉与近战。保留智商档位、远距离自主行动和扩展01–09支持。",
       "requires": [],
-      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。Forge 1.20.1 / Java 17。替换旧主模组；保留配置。Manus 使用云端任务与积分，非即时聊天；未用各家付费账号实测。",
+      "warning": "Forge 1.20.1 / Java17，客户端和服务端均更新本体。需要允许AI控制伙伴；连续任务需自主观察。遵守真实材料、工具、距离和领地事件。伙伴不是登录玩家，专属机器GUI/特殊配方不保证兼容；睡觉不计入玩家跳夜人数。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.8-forge-mc1.20.1.jar",
-      "size": 99641,
-      "sha256": "971eed980b144059ea37113fd368d37e182425bc781975db1b8271b56bec06ba",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.8/easy-mc-friend-0.3.8-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.9-forge-mc1.20.1.jar",
+      "size": 140448,
+      "sha256": "252567d648bd1177513bd88c7827b522f8d66dcb4540bb34d73f489e0b120531",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.9/easy-mc-friend-0.3.9-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
