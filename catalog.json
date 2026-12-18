@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.9",
+  "release": "v0.3.10",
   "published": "2026-12-18",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.9",
+      "version": "0.3.10",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "本体生存动作：蹲跑、真实容器取放、装备、搭建、持续挖掘、工作台合成、睡觉与近战。保留智商档位、远距离自主行动和扩展01–09支持。",
+      "description": "修复进世界/保存设置误停跟随，AI移动使用可达落脚点并反馈失败原因；保留真实容器、搭建、挖掘、合成、睡觉、近战和扩展01–09。",
       "requires": [],
-      "warning": "Forge 1.20.1 / Java17，客户端和服务端均更新本体。需要允许AI控制伙伴；连续任务需自主观察。遵守真实材料、工具、距离和领地事件。伙伴不是登录玩家，专属机器GUI/特殊配方不保证兼容；睡觉不计入玩家跳夜人数。",
+      "warning": "Forge1.20.1 / Java17；旧存档若已经停留，重启后用一次 /friend follow 恢复。/friend status 可查看控制与路径状态。客户端与服务器均更新本体，保留存档与配置。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.9-forge-mc1.20.1.jar",
-      "size": 140448,
-      "sha256": "252567d648bd1177513bd88c7827b522f8d66dcb4540bb34d73f489e0b120531",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.9/easy-mc-friend-0.3.9-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.10-forge-mc1.20.1.jar",
+      "size": 142057,
+      "sha256": "0317e4f4a527ca609bb926463ab4167f67d6c7bc6e7ad1db9c82280ba2a7f506",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.10/easy-mc-friend-0.3.10-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
