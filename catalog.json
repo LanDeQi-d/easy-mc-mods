@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.12",
+  "release": "easy-skin-v0.1.0",
   "published": "2026-12-18",
   "entries": [
     {
@@ -309,6 +309,24 @@
       "size": 29294,
       "sha256": "1b91af12c0dac508e8b166cccacd8746ded894199693c983b93159d63e93c570",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.0/easy-mc-friend-0.1.0-fabric-mc26.3.jar"
+    },
+    {
+      "id": "skin-forge-1201",
+      "name": "easy Skin",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "离线账号和正版账号均可在本机应用本地64×64 PNG皮肤，支持宽/细手臂、第三人称、第一人称手臂、背包预览与头像，独立使用，无需API。",
+      "requires": [],
+      "warning": "仅客户端、本机显示，不自动同步给其他玩家，不改变服务器账号验证。Forge1.20.1 / Java17；64×64 PNG，不超过1MB。/easyskin 打开设置。",
+      "type": "mod",
+      "symbol": "◈",
+      "filename": "easy-skin-0.1.0-forge-mc1.20.1.jar",
+      "size": 19130,
+      "sha256": "3e7a9b9cd8c976fcd64cfb9290fda2dacb0b1db9f0a0da56db40166a38d633f4",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/easy-skin-v0.1.0/easy-skin-0.1.0-forge-mc1.20.1.jar"
     }
   ]
 }

@@ -14,3 +14,4 @@ b9cf6f8444ab80edcf815d7358ed46cc6ec3635d806fd0373f3f9cb6d4c719fc  easy-mc-friend
 06ffe49475dd37cac1a94502ef2f349d83de1ee4fec9c8c6b32c850632106199  easy-mc-friend-0.1.0-fabric-mc26.1.jar
 7b757664acf80cecceee1bdb5939278bfba6cabdd7ea15d9038117d0c50d4588  easy-mc-friend-0.1.0-fabric-mc26.2.jar
 1b91af12c0dac508e8b166cccacd8746ded894199693c983b93159d63e93c570  easy-mc-friend-0.1.0-fabric-mc26.3.jar
+3e7a9b9cd8c976fcd64cfb9290fda2dacb0b1db9f0a0da56db40166a38d633f4  easy-skin-0.1.0-forge-mc1.20.1.jar

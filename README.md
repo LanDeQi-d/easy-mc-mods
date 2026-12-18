@@ -1,3 +1,9 @@
+## easy Skin · 独立玩家皮肤模组
+
+[下载 easy Skin 0.1.0（Forge 1.20.1）](https://github.com/LanDeQi-d/easy-mc-mods/releases/download/easy-skin-v0.1.0/easy-skin-0.1.0-forge-mc1.20.1.jar) · [使用范围与更新说明](https://github.com/LanDeQi-d/easy-mc-mods/releases/tag/easy-skin-v0.1.0)
+
+离线账号可导入本地64×64 PNG皮肤。宽/细手臂可选，`/easyskin` 打开设置；只在本机显示，无需伙伴模组或API，不改变服务器登录验证。将JAR放入当前Forge1.20.1实例的mods文件夹；Java17。
+
 > **重要修复：主模组 0.3.3 与全部扩展更新了正式环境方法映射。旧版在召唤/渲染/清理时可能崩溃，请升级所有已安装的 easy MC Friend JAR。**
 
 # easy MC Friend 0.3.6 · Forge 1.20.1
