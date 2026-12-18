@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.5",
+  "release": "v0.3.6",
   "published": "2026-12-18",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "API 伙伴：DeepSeek、OpenAI、Kimi、NVIDIA、MiMo、豆包、Gemini、自定义兼容服务及 Manus v2 任务适配；兼容 01～08 扩展。",
+      "description": "API 伙伴：角色台词与动作分离、自主环境决策、有限导航与观察，支持六家新增 API 和 01～08 扩展。",
       "requires": [],
       "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。Forge 1.20.1 / Java 17。替换旧主模组；保留配置。Manus 使用云端任务与积分，非即时聊天；未用各家付费账号实测。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.4-forge-mc1.20.1.jar",
-      "size": 80619,
-      "sha256": "65d378f9b983432310d2e3ffe180934608c8a249a3814ff7f13f31228c18ac8e",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.5/easy-mc-friend-0.3.4-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.5-forge-mc1.20.1.jar",
+      "size": 87479,
+      "sha256": "fb038231b8451c8a80c4281c3d0c997b4f445b2d79695974152e6abc075e3535",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.6/easy-mc-friend-0.3.5-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
