@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension03-v0.2.0",
+  "release": "ime-fix-v0.1.0",
   "published": "2026-12-19",
   "entries": [
     {
@@ -367,6 +367,24 @@
       "size": 17749,
       "sha256": "27bb50e7920acfc62cd3089356ec38e0549be2a850c497102e7924e459069395",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension11-v0.1.0/easy-friend-11-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "ime-fix-forge-1201",
+      "name": "easy IME Fix",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "Windows中文输入防卡键：游玩时按窗口暂时隔离IME，打开聊天/菜单或失焦后恢复；自动清理漏掉的松键，F8手动释放，可在模组配置分别开关。",
+      "requires": [],
+      "warning": "仅客户端 / Forge47.4+ / Java17。原生自动修复针对Windows10/11，不依赖伙伴主包，服务器无需安装。不改变系统输入法；实际微软/搜狗候选流程需人工验收，自动按键宏可关闭自动释放以兼容。",
+      "type": "mod",
+      "symbol": "⌨",
+      "filename": "easy-ime-fix-0.1.0-forge-mc1.20.1.jar",
+      "size": 17251,
+      "sha256": "838618713cd52fc982eeabe999b3fff3f8c77ad25cea32daa6ef522df2b60985",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/ime-fix-v0.1.0/easy-ime-fix-0.1.0-forge-mc1.20.1.jar"
     }
   ]
 }
