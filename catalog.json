@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "ime-fix-v0.1.0",
+  "release": "friend-extension03-v0.2.1",
   "published": "2026-12-19",
   "entries": [
     {
@@ -65,22 +65,22 @@
     {
       "id": "friend-extension-03",
       "name": "03 · 40款车与运动驾驶",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "40款现实车型名称的原创低多边形车模；分车型驱动与动力调校、空格手刹漂移、运动追车镜头、可关闭的动漫胎烟与车库预览。保留伙伴乘车和赛点竞速。",
+      "description": "40款车可前进/倒车跨过半格及更低的台阶，修复连地毯都会卡住的问题；保留运动镜头、漂移、动漫胎烟、伙伴乘车与竞速。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "需主包0.3.17 / Forge1.20.1 / Java17。主包与扩展03都需客户端、服务端同步更新，03通信协议已升级。旧车型编号0–24保留；原创低多边形外形和街机驾驶，数值为游戏调校，并非厂商实测或原游戏物理。",
+      "warning": "需主包0.3.17 / Forge1.20.1 / Java17。仅更新扩展03至0.2.1，联机服务端也需更新。单次跨步上限0.5格，整格直立台阶和低顶棚仍会阻挡。保留40款原创低多边形车辆和游戏调校参数。",
       "type": "mod",
       "symbol": "▱",
-      "filename": "easy-friend-03-0.2.0-forge-mc1.20.1.jar",
-      "size": 67904,
-      "sha256": "a419bd9c3f42d73f1414fccbd0408611a2f5855d550cb514cf499e8af33c1fec",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.2.0/easy-friend-03-0.2.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-03-0.2.1-forge-mc1.20.1.jar",
+      "size": 67929,
+      "sha256": "99d3fdf26619c275825e328e708f64ca55e5f537c35d1430f5d6bb03ee62636d",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.2.1/easy-friend-03-0.2.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-04",
