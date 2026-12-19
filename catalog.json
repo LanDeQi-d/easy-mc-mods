@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.13",
+  "release": "friend-extension10-v0.2.0",
   "published": "2026-12-19",
   "entries": [
     {
@@ -205,22 +205,22 @@
     {
       "id": "friend-extension-10",
       "name": "10 · 战术动作",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "疾跑左Shift滑铲、滑铲接跳与转向；B走路趴下/疾跑飞扑；Caps Lock/Y左右探头。支持玩家及自己的伙伴；针对TaCZ1.1.4适配真实弹道起点。",
+      "description": "新增原创第一人称手臂/持枪视图过渡、滑铲回身保留惯性、起跳后A/D交叉变向、跳跃输入缓冲。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "需要主包0.3.13，双端安装。保留摔伤、碰撞和冷却；非疾跑左Shift仍为普通蹲下。Caps Lock仍切换系统大小写。其他枪包及动作模组须验证。",
+      "warning": "主包0.3.13 / Forge1.20.1 / Java17。客户端与服务端均更新扩展10至0.2.0；不能与旧扩展混装。保留碰撞与摔伤，无二段跳；具体手感与CODM并非一致。",
       "type": "mod",
       "symbol": "➤",
-      "filename": "easy-friend-10-0.1.0-forge-mc1.20.1.jar",
-      "size": 32893,
-      "sha256": "e9a7856b7c5c4777f154cb420e7afeeafb2ba00c78e5d60520b7804e91588abe",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.13/easy-friend-10-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-10-0.2.0-forge-mc1.20.1.jar",
+      "size": 40042,
+      "sha256": "12388a2ad97db8daa26ac50ac6e996f295667ceb40908b2505bf05e16244c545",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension10-v0.2.0/easy-friend-10-0.2.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-iris-04",
@@ -333,20 +333,20 @@
     {
       "id": "skin-forge-1201",
       "name": "easy Skin",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "离线账号自定义皮肤与多人同步：服务器和玩家安装新版后，支持后加入获取、PNG/宽细手臂实时更新、撤回分享和离线清理，无需API。",
+      "description": "自己的本地皮肤与其他玩家共享皮肤分离；复用本人UUID的NPC也不会套用本地自定义皮肤。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；多人同步需服务器和相关玩家安装0.2.0，在 /easyskin 开启分享（默认关闭）。仅客户端安装仍为本机显示。不改变服务器登录验证，其他接收者可自行保存已收到图片。",
+      "warning": "Forge1.20.1 / Java17；其他玩家需主动分享且服务器支持easy Skin同步，否则保留原版皮肤。不会为未分享的玩家编造自定义皮肤。",
       "type": "mod",
       "symbol": "◈",
-      "filename": "easy-skin-0.2.0-forge-mc1.20.1.jar",
-      "size": 39947,
-      "sha256": "8ac364feec416e89d69a23dd5e200eddbc7f09a55d444e535c2df85cdccbd8ee",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/easy-skin-v0.2.0/easy-skin-0.2.0-forge-mc1.20.1.jar"
+      "filename": "easy-skin-0.2.1-forge-mc1.20.1.jar",
+      "size": 40137,
+      "sha256": "bf1c36ec9e48f715ec26b022c18182fd01278c51caa54ac1fb8664f8bf015c89",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension10-v0.2.0/easy-skin-0.2.1-forge-mc1.20.1.jar"
     }
   ]
 }

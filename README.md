@@ -1,3 +1,16 @@
+## 最新更新：扩展10 0.2.0 + easy Skin 0.2.1
+
+主包继续使用0.3.13，Minecraft Java1.20.1 / Forge47.4+ / Java17。替换旧扩展和旧easy Skin，保留设置。
+
+- 滑铲回身跳：疾跑→左Shift→转身约180°→空格；保留原惯性，起跳后可用A/D交叉切向。普通疾跑起跳也支持受限空中切向。
+- 第一人称增加原创压低、前伸、低姿保持、空中摆动和过渡。使用/瞄准时不额外偏移持枪视图；不是原作手指骨骼动画或所有枪包重制。
+- 不增加二段跳，不抬高空中垂直速度；保留碰撞、摔伤及速度上限。受Minecraft和TPS限制，手感不是对CODM的完整复制。
+- 协议更新：服务器、客户端必须同时更新扩展10至0.2.0。
+- easy Skin区分本人实体与其他玩家，防止NPC复用UUID套用本机皮肤。已分享玩家显示其本人的共享皮肤；未分享者保留原版皮肤。
+
+验证：72项Forge游戏测试；真实客户端回身跳、空中双向切向与手部矩阵复位；easy Skin两个真实客户端9项皮肤隔离/同步检查。保留已有模组目录其他条目。
+
+
 ## 最新：扩展10 战术动作 + 主包0.3.13
 
 [下载扩展10](https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.13/easy-friend-10-0.1.0-forge-mc1.20.1.jar) · [配套主包0.3.13](https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.13/easy-mc-friend-0.3.13-forge-mc1.20.1.jar) · [操作与安装说明](https://github.com/LanDeQi-d/easy-mc-mods/releases/tag/v0.3.13)
