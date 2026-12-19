@@ -1,4 +1,4 @@
-f17800338aa8cf332782d1def093e759a4d9f44a00ec7eeb0449aa811fc62fb6  easy-mc-friend-0.3.15-forge-mc1.20.1.jar
+e629caf3238767b49486a4a5db337ebaa8370618edfd10b9da35114040feb1c4  easy-mc-friend-0.3.16-forge-mc1.20.1.jar
 354160af56d08c9365d6b4625a660c2fbfa9487c8f1362b26082bbfaa412592d  easy-friend-01-0.1.1-forge-mc1.20.1.jar
 5c25c35d3f7958cbf0250cbf2f5a7c719fabdae2b5e26793edae09078281b91b  easy-friend-02-0.1.1-forge-mc1.20.1.jar
 c1b853ea0d5233fe02a031ece9f8200b23e407be74a657e04e7f0f0302b7246a  easy-friend-03-0.1.1-forge-mc1.20.1.jar
@@ -16,3 +16,4 @@ b9cf6f8444ab80edcf815d7358ed46cc6ec3635d806fd0373f3f9cb6d4c719fc  easy-mc-friend
 7b757664acf80cecceee1bdb5939278bfba6cabdd7ea15d9038117d0c50d4588  easy-mc-friend-0.1.0-fabric-mc26.2.jar
 1b91af12c0dac508e8b166cccacd8746ded894199693c983b93159d63e93c570  easy-mc-friend-0.1.0-fabric-mc26.3.jar
 bf1c36ec9e48f715ec26b022c18182fd01278c51caa54ac1fb8664f8bf015c89  easy-skin-0.2.1-forge-mc1.20.1.jar
+27bb50e7920acfc62cd3089356ec38e0549be2a850c497102e7924e459069395  easy-friend-11-0.1.0-forge-mc1.20.1.jar

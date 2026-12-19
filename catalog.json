@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "v0.3.15",
+  "release": "friend-extension11-v0.1.0",
   "published": "2026-12-19",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.15",
+      "version": "0.3.16",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "新增伙伴手机、完全自主模式及右键互动玩法入口。手机支持远程聊天、任务、传送、模式和设置；完全自主可选择攻击玩家，遵守PVP和保护规则。",
+      "description": "新增右键互动的扩展11入口与规则界面，手机可手动执行MC原版指令；保留伙伴手机、完全自主与生存行为。",
       "requires": [],
-      "warning": "主包协议升级，客户端和服务端都需0.3.15；Forge1.20.1 / Java17。扩展01–10不用换。完全自主默认关闭，API授权与调用限制继续生效；不授予管理员权限或未实现能力。",
+      "warning": "Forge1.20.1 / Java17；客户端与服务端均更新主包至0.3.16以使用扩展11。手机指令按玩家权限执行，不提升OP；扩展01–10不用换。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.15-forge-mc1.20.1.jar",
-      "size": 196708,
-      "sha256": "f17800338aa8cf332782d1def093e759a4d9f44a00ec7eeb0449aa811fc62fb6",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.15/easy-mc-friend-0.3.15-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.16-forge-mc1.20.1.jar",
+      "size": 201747,
+      "sha256": "e629caf3238767b49486a4a5db337ebaa8370618edfd10b9da35114040feb1c4",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension11-v0.1.0/easy-mc-friend-0.3.16-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -347,6 +347,26 @@
       "size": 40137,
       "sha256": "bf1c36ec9e48f715ec26b022c18182fd01278c51caa54ac1fb8664f8bf015c89",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension10-v0.2.0/easy-skin-0.2.1-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-11",
+      "name": "11 · 伙伴猎人",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "右键伙伴→和伙伴玩→11。玩家逃生，API伙伴猎人追击；末影龙目标/限时生存、先跑与可关闭的远距重整。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "需主包0.3.16 / Forge1.20.1 / Java17，双端安装。真实生存伤害和正常掉落，猎人被击倒后30秒重整；需有效API。不会自动挖搭或穿墙。",
+      "type": "mod",
+      "symbol": "⌖",
+      "filename": "easy-friend-11-0.1.0-forge-mc1.20.1.jar",
+      "size": 17749,
+      "sha256": "27bb50e7920acfc62cd3089356ec38e0549be2a850c497102e7924e459069395",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension11-v0.1.0/easy-friend-11-0.1.0-forge-mc1.20.1.jar"
     }
   ]
 }
