@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension03-v0.2.1",
+  "release": "friend-combat-tracks-v0.3.18",
   "published": "2026-12-19",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.17",
+      "version": "0.3.18",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "保留伙伴手机、完全自主、生存行为与扩展11；车辆手机入口升级为40款车型车库，可查看模型与属性。",
+      "description": "修复TaCZ创造无限弹药箱供弹、膛内最后一发、拔枪与拉栓状态；AI持枪攻击使用真实弹丸，保留手机、记忆与生存行为。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；使用车辆扩展03 0.2.0时，主包需升级至0.3.17。手机指令仍按玩家权限执行；扩展01–02、04–11不需要替换。",
+      "warning": "Forge1.20.1 / Java17；TaCZ 1.1.4实测。创造箱须在伙伴背包或副手且匹配弹种；普通弹药仍需先装填。与新版02/03一起使用时双端更新主包。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.17-forge-mc1.20.1.jar",
-      "size": 201640,
-      "sha256": "69712a092f42309955c48e5b3a5639dff819cae13091f98c4ebcafd58ff26064",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.2.0/easy-mc-friend-0.3.17-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.18-forge-mc1.20.1.jar",
+      "size": 206939,
+      "sha256": "aafcda5cc2700b98e9d7cb91b286c3198ba629068869272cf2eccca5d1521332",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-combat-tracks-v0.3.18/easy-mc-friend-0.3.18-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -44,43 +44,43 @@
     },
     {
       "id": "friend-extension-02",
-      "name": "02 · TaCZ 单挑",
-      "version": "0.1.1",
+      "name": "02 · 随机同枪非致死单挑",
+      "version": "0.2.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "使用真实 TaCZ 枪械和弹药，与伙伴进行虚拟生命单挑。",
+      "description": "随机同枪、双方50生命的非致死TaCZ单挑；从已加载枪池抽取，包括标准扩展枪包。临时练习枪和生命结束恢复。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。还需自行安装 TaCZ 1.1.4 或兼容版；本应用不分发 TaCZ。",
+      "warning": "需主包0.3.18及TaCZ 1.1.4+ / Forge1.20.1。需有效API控制伙伴战术；训练枪自动供弹，不发放永久枪械。特殊脚本枪需实际验收。",
       "type": "mod",
       "symbol": "⌖",
-      "filename": "easy-friend-02-0.1.1-forge-mc1.20.1.jar",
-      "size": 8012,
-      "sha256": "5c25c35d3f7958cbf0250cbf2f5a7c719fabdae2b5e26793edae09078281b91b",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-02-0.1.1-forge-mc1.20.1.jar"
+      "filename": "easy-friend-02-0.2.0-forge-mc1.20.1.jar",
+      "size": 15129,
+      "sha256": "937117bf403f43ffd9c4579ecb169b7dbc550845d6fec8b0c8aca7185f131d7a",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-combat-tracks-v0.3.18/easy-friend-02-0.2.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-03",
       "name": "03 · 40款车与运动驾驶",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "40款车可前进/倒车跨过半格及更低的台阶，修复连地毯都会卡住的问题；保留运动镜头、漂移、动漫胎烟、伙伴乘车与竞速。",
+      "description": "40车型、半格跨步与更温和的键盘操控；新增独立维度的训练环、秋名山风格山道、纽北风格森林长环，含临时练习车和返回入口。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "需主包0.3.17 / Forge1.20.1 / Java17。仅更新扩展03至0.2.1，联机服务端也需更新。单次跨步上限0.5格，整格直立台阶和低顶棚仍会阻挡。保留40款原创低多边形车辆和游戏调校参数。",
+      "warning": "需主包0.3.18 / Forge1.20.1 / Java17，双端更新并重启。赛道是原创压缩布局，非实地1:1复刻；只在独立维度生成，普通世界建筑不被改写。",
       "type": "mod",
       "symbol": "▱",
-      "filename": "easy-friend-03-0.2.1-forge-mc1.20.1.jar",
-      "size": 67929,
-      "sha256": "99d3fdf26619c275825e328e708f64ca55e5f537c35d1430f5d6bb03ee62636d",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.2.1/easy-friend-03-0.2.1-forge-mc1.20.1.jar"
+      "filename": "easy-friend-03-0.3.0-forge-mc1.20.1.jar",
+      "size": 93410,
+      "sha256": "5ea7b6784676294103e309b254955fbf59148dd081670bbd38f2286bbfa549b4",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-combat-tracks-v0.3.18/easy-friend-03-0.3.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-04",
