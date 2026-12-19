@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension10-v0.3.0",
+  "release": "v0.3.14",
   "published": "2026-12-19",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.13",
+      "version": "0.3.14",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "保留自然行动、背包和工作计划；新增扩展10战术动作接口、动作等待和姿态动画协调。",
+      "description": "主包修复“正在靠近玩家”等机械动作旁白漏过滤；保留混合句中的正常台词，动作仍独立执行。包含既有生存行为及扩展01–10支持。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；扩展10需要本体0.3.13，客户端与服务端均更新；替换旧主包，不同时保留两个版本。",
+      "warning": "Minecraft1.20.1 / Forge47.4+ / Java17。建议客户端和服务端均更新主包；保留API、提示词、皮肤及存档，扩展01–10无需替换。常见旁白会被过滤，自然语言变体无法穷举；伙伴不是完整登录玩家。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.13-forge-mc1.20.1.jar",
-      "size": 176795,
-      "sha256": "e3eccb7b53c56cdc319c272a34fbbf10dd7ef66657ddc2ae89078ad89fb6ce2a",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.13/easy-mc-friend-0.3.13-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.14-forge-mc1.20.1.jar",
+      "size": 177854,
+      "sha256": "7e21b82ea5671083a5911224c29335febfea0fe6c5f59d7bd2fed2aba97dc790",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.14/easy-mc-friend-0.3.14-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
