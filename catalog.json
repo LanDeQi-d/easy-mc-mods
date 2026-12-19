@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension11-v0.1.0",
+  "release": "friend-extension03-v0.2.0",
   "published": "2026-12-19",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.16",
+      "version": "0.3.17",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "新增右键互动的扩展11入口与规则界面，手机可手动执行MC原版指令；保留伙伴手机、完全自主与生存行为。",
+      "description": "保留伙伴手机、完全自主、生存行为与扩展11；车辆手机入口升级为40款车型车库，可查看模型与属性。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；客户端与服务端均更新主包至0.3.16以使用扩展11。手机指令按玩家权限执行，不提升OP；扩展01–10不用换。",
+      "warning": "Forge1.20.1 / Java17；使用车辆扩展03 0.2.0时，主包需升级至0.3.17。手机指令仍按玩家权限执行；扩展01–02、04–11不需要替换。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.16-forge-mc1.20.1.jar",
-      "size": 201747,
-      "sha256": "e629caf3238767b49486a4a5db337ebaa8370618edfd10b9da35114040feb1c4",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension11-v0.1.0/easy-mc-friend-0.3.16-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.17-forge-mc1.20.1.jar",
+      "size": 201640,
+      "sha256": "69712a092f42309955c48e5b3a5639dff819cae13091f98c4ebcafd58ff26064",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.2.0/easy-mc-friend-0.3.17-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -64,23 +64,23 @@
     },
     {
       "id": "friend-extension-03",
-      "name": "03 · 25 辆车与竞速",
-      "version": "0.1.1",
+      "name": "03 · 40款车与运动驾驶",
+      "version": "0.2.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "25 款现实型号名称的方块风格车辆，支持驾驶、乘坐与自定赛点竞速。",
+      "description": "40款现实车型名称的原创低多边形车模；分车型驱动与动力调校、空格手刹漂移、运动追车镜头、可关闭的动漫胎烟与车库预览。保留伙伴乘车和赛点竞速。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。原创方块建模，不是现实汽车的高精度授权模型。",
+      "warning": "需主包0.3.17 / Forge1.20.1 / Java17。主包与扩展03都需客户端、服务端同步更新，03通信协议已升级。旧车型编号0–24保留；原创低多边形外形和街机驾驶，数值为游戏调校，并非厂商实测或原游戏物理。",
       "type": "mod",
       "symbol": "▱",
-      "filename": "easy-friend-03-0.1.1-forge-mc1.20.1.jar",
-      "size": 27018,
-      "sha256": "c1b853ea0d5233fe02a031ece9f8200b23e407be74a657e04e7f0f0302b7246a",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-03-0.1.1-forge-mc1.20.1.jar"
+      "filename": "easy-friend-03-0.2.0-forge-mc1.20.1.jar",
+      "size": 67904,
+      "sha256": "a419bd9c3f42d73f1414fccbd0408611a2f5855d550cb514cf499e8af33c1fec",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.2.0/easy-friend-03-0.2.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-04",
