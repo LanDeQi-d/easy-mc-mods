@@ -1,3 +1,9 @@
+## 最新：扩展10 战术动作 + 主包0.3.13
+
+[下载扩展10](https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.13/easy-friend-10-0.1.0-forge-mc1.20.1.jar) · [配套主包0.3.13](https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.13/easy-mc-friend-0.3.13-forge-mc1.20.1.jar) · [操作与安装说明](https://github.com/LanDeQi-d/easy-mc-mods/releases/tag/v0.3.13)
+
+疾跑左Shift滑铲；B走路趴下、疾跑飞扑；Caps Lock/Y左右探头。请替换旧主包并双端安装。
+
 ## easy Skin 0.2.0 · 玩家皮肤与多人同步
 
 [下载JAR（Forge1.20.1）](https://github.com/LanDeQi-d/easy-mc-mods/releases/download/easy-skin-v0.2.0/easy-skin-0.2.0-forge-mc1.20.1.jar) · [多人安装与同步说明](https://github.com/LanDeQi-d/easy-mc-mods/releases/tag/easy-skin-v0.2.0)
@@ -6,15 +12,15 @@
 
 > **重要修复：主模组 0.3.3 与全部扩展更新了正式环境方法映射。旧版在召唤/渲染/清理时可能崩溃，请升级所有已安装的 easy MC Friend JAR。**
 
-# easy MC Friend 0.3.6 · Forge 1.20.1
+# easy MC Friend 0.3.13 · Forge 1.20.1
 
 这是在原有同伴基础上实现的可运行扩展首版，不是对所有整合包的完整自动化承诺。最终文件在项目的 `交付更新` 目录。
 
 ## 安装
 
 1. 使用 Minecraft Java **1.20.1 + Forge 47.4.x + Java 17**。
-2. 删除实例中旧的 easy MC Friend 主模组，换成 `easy-mc-friend-0.3.2-forge-mc1.20.1.jar`。保留 `config/easy-mc-friend`，不会清除设置。
-3. 把需要的 01～08 扩展 JAR 放入 `mods`。扩展依赖本主模组；02 还必须自行安装 TaCZ 1.1.4 或兼容版本。多人服务器与客户端应安装一致的主模组和扩展。
+2. 删除实例中旧的 easy MC Friend 主模组，换成 `easy-mc-friend-0.3.13-forge-mc1.20.1.jar`。保留 `config/easy-mc-friend`，不会清除设置。
+3. 把需要的 01～10 扩展 JAR 放入 `mods`。扩展依赖本主模组；02 还必须自行安装 TaCZ 1.1.4 或兼容版本。多人服务器与客户端应安装一致的主模组和扩展。
 4. **04 光影 ZIP 放 `shaderpacks`，不要放 `mods`，不要解压后多套一层文件夹。** 在 Iris 光影菜单选择本包。官方 Iris 不支持 Forge；需要按加载器选独立实例或兼容的 Forge 渲染方案。ZIP 不会把 Forge 变成 Fabric。第三方渲染器与第三方光影均不捆绑。
 5. 已存在的 Fabric 五个版本是此前的基础版，未获得这次 Forge 实体扩展；不能把 Forge JAR 放进 Fabric。
 
@@ -451,3 +457,19 @@ AI计划里的 open_container / take / deposit / place / break / sleep，如果�
 4. 开启AI动作权限后，让伙伴从稍远的箱子取物；应先步行接近，才转头开箱取物。路上更换箱子或停止，后续动作应取消。
 5. 要求穿盔甲、把盾牌换到副手；检查来源物品减少、旧装备保留。绑定诅咒不能被替换。
 6. `/friend status` 查看姿态/步速、任务阶段与真实动作反馈；`/friend inventory` 查看装备与背包。
+
+
+## easy MC Friend 0.3.13 + 扩展10 战术动作
+
+适用 Minecraft Java 1.20.1 / Forge 47.4+ / Java 17。先退出游戏，将旧主包换为0.3.13，再加入扩展10；保留原配置和存档。多人客户端、服务端均需相同版本。
+
+- 疾跑时按左 Shift 滑铲；滑铲约0.2秒后空格接跳，可转向。非疾跑时左 Shift 保留原版蹲下。
+- B：走路/站立时趴下，疾跑时飞扑，趴下时起身。
+- 按住 Caps Lock 左探头、Y右探头，Home停止；按键可改。Caps Lock仍保留系统大小写功能。
+- 真实碰撞、冷却、匍匐限速、低顶检查；不提供无敌或免摔伤。
+- 伙伴战术动作与主包工作计划、扩展05动画协调；/friend game10 查看说明。
+- 针对TaCZ1.1.4校验真实子弹起点；其他版本、特殊枪包与第三方动作替换需单独验证。
+
+这是借鉴战术射击游戏的原创动作，不包含原作资源，也不承诺完整复刻COD/CODM的身法系统。
+
+验证：50项单元测试、71项Forge游戏测试、11项真实客户端/服务端操作检查；正式环境映射检查通过。玩家动作无需API。保留已有01–09与独立easy Skin下载。

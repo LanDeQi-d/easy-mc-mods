@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "easy-skin-v0.2.0",
-  "published": "2026-12-18",
+  "release": "v0.3.13",
+  "published": "2026-12-19",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.12",
+      "version": "0.3.13",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "自然行为更新：跟随疾跑/步行与蹲伏、走近再交互、选真实工具采集、背包进食后恢复武器、穿戴盔甲和副手换装，保留扩展01–09。",
+      "description": "保留自然行动、背包和工作计划；新增扩展10战术动作接口、动作等待和姿态动画协调。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；客户端与服务器均更新本体。手动停止优先；进食沿用每次恢复2点生命，不是完整玩家饥饿度。复杂地形和模组机器仍需验证。",
+      "warning": "Forge1.20.1 / Java17；扩展10需要本体0.3.13，客户端与服务端均更新；替换旧主包，不同时保留两个版本。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.12-forge-mc1.20.1.jar",
-      "size": 174397,
-      "sha256": "42f95b29d24511665c97aed0d3f7b8be23996a644e5dc473fdff8247dcb0c17f",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.12/easy-mc-friend-0.3.12-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.13-forge-mc1.20.1.jar",
+      "size": 176795,
+      "sha256": "e3eccb7b53c56cdc319c272a34fbbf10dd7ef66657ddc2ae89078ad89fb6ce2a",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.13/easy-mc-friend-0.3.13-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -201,6 +201,26 @@
       "size": 47304,
       "sha256": "d9dd3e3b58d010f817162654678781eb52320b178157d720a6b9c86190b967ff",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.8/easy-friend-09-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-10",
+      "name": "10 · 战术动作",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "疾跑左Shift滑铲、滑铲接跳与转向；B走路趴下/疾跑飞扑；Caps Lock/Y左右探头。支持玩家及自己的伙伴；针对TaCZ1.1.4适配真实弹道起点。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "需要主包0.3.13，双端安装。保留摔伤、碰撞和冷却；非疾跑左Shift仍为普通蹲下。Caps Lock仍切换系统大小写。其他枪包及动作模组须验证。",
+      "type": "mod",
+      "symbol": "➤",
+      "filename": "easy-friend-10-0.1.0-forge-mc1.20.1.jar",
+      "size": 32893,
+      "sha256": "e9a7856b7c5c4777f154cb420e7afeeafb2ba00c78e5d60520b7804e91588abe",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.13/easy-friend-10-0.1.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-iris-04",
