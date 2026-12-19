@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension10-v0.2.0",
+  "release": "friend-extension10-v0.2.1",
   "published": "2026-12-19",
   "entries": [
     {
@@ -205,22 +205,22 @@
     {
       "id": "friend-extension-10",
       "name": "10 · 战术动作",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "新增原创第一人称手臂/持枪视图过渡、滑铲回身保留惯性、起跳后A/D交叉变向、跳跃输入缓冲。",
+      "description": "修复滑铲、趴下、飞扑时第一人称双手套用第三人称位置；修复第三人称肩部连接点，缩小持枪视图摆幅；保留回身跳与空中切向。",
       "requires": [
         "friend-forge-1201"
       ],
       "warning": "主包0.3.13 / Forge1.20.1 / Java17。客户端与服务端均更新扩展10至0.2.0；不能与旧扩展混装。保留碰撞与摔伤，无二段跳；具体手感与CODM并非一致。",
       "type": "mod",
       "symbol": "➤",
-      "filename": "easy-friend-10-0.2.0-forge-mc1.20.1.jar",
-      "size": 40042,
-      "sha256": "12388a2ad97db8daa26ac50ac6e996f295667ceb40908b2505bf05e16244c545",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension10-v0.2.0/easy-friend-10-0.2.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-10-0.2.1-forge-mc1.20.1.jar",
+      "size": 41083,
+      "sha256": "13500bd63bfc39282c3be0512b17b17369548e350d8c6ed3ca97cd6f2f4757ad",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension10-v0.2.1/easy-friend-10-0.2.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-iris-04",
