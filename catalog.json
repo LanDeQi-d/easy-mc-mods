@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-player-damage-v0.3.22",
+  "release": "friend-epic-item-v0.3.23",
   "published": "2026-12-20",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.22",
+      "version": "0.3.23",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "新增默认开启的玩家攻击伙伴受伤开关；关闭后阻止玩家近战及可归属玩家的投射物、TaCZ枪弹伤害，环境与怪物伤害不变。设置由服务端按伙伴主人保存，离线有效。保留工作方块及史诗战斗适配。",
+      "description": "新增默认开启的“仅史诗物品使用史诗动作”设置：开启时仅主手持有epicfight物品启用，关闭后普通非枪械物品也能用。设置即时保存并同步给所有观察玩家，战斗中切换自动清理旧连招；TaCZ继续独立射击。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；02豁免需同时更新02至0.2.1；史诗战斗可选，实测20.15.4。",
+      "warning": "Forge1.20.1 / Java17；史诗战斗可选，实测20.15.4；主包网络协议升为5，客户端/服务端一起更新。02、03、07等扩展版本不变。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.22-forge-mc1.20.1.jar",
-      "size": 230068,
-      "sha256": "1056e66c4de25619ac7d172fc06bde26ceeabb50a2ae1e97a1a0455e6d7230dc",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-player-damage-v0.3.22/easy-mc-friend-0.3.22-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.23-forge-mc1.20.1.jar",
+      "size": 235247,
+      "sha256": "8fbb7ef97e44cca872a5d00baf8be1b4a84bc9f14e72514abbe699bf1a91aea2",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-epic-item-v0.3.23/easy-mc-friend-0.3.23-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",

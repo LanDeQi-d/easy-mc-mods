@@ -1,4 +1,4 @@
-1056e66c4de25619ac7d172fc06bde26ceeabb50a2ae1e97a1a0455e6d7230dc  easy-mc-friend-0.3.22-forge-mc1.20.1.jar
+8fbb7ef97e44cca872a5d00baf8be1b4a84bc9f14e72514abbe699bf1a91aea2  easy-mc-friend-0.3.23-forge-mc1.20.1.jar
 354160af56d08c9365d6b4625a660c2fbfa9487c8f1362b26082bbfaa412592d  easy-friend-01-0.1.1-forge-mc1.20.1.jar
 94046b51e00fdf7dc6a93a76546d2f95b6353f40648c003c69bc062b444ef478  easy-friend-02-0.2.1-forge-mc1.20.1.jar
 ec9b04cdd1af84de6b0f726cc3c0a1f400c7355cf956d130ab5a37bbfbf5a3ca  easy-friend-03-0.3.5-forge-mc1.20.1.jar
