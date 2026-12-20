@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension03-v0.3.3",
+  "release": "friend-extension03-v0.3.4",
   "published": "2026-12-20",
   "entries": [
     {
@@ -65,22 +65,22 @@
     {
       "id": "friend-extension-03",
       "name": "03 · 40款车与运动驾驶",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "成功获得车辆后自动发放绑定车钥匙，满背包掉落到脚边；旧车首次由车主右键使用时补发，重载或钥匙放车不重复发放。",
+      "description": "修复车内持手机右键被车辆拦截；手机优先打开并保留座位和驾驶权。车钥匙使用独立纹理，修复黑紫缺失贴图。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "需主包0.3.19；客户端与服务端均更新03并重启。赛道临时车不发永久钥匙，保留0.3.2车辆位移修复及驾驶授权。",
+      "warning": "需主包0.3.19；客户端与服务端均更新03并重启，保留自动发钥匙及车辆移动修复。",
       "type": "mod",
       "symbol": "▱",
-      "filename": "easy-friend-03-0.3.3-forge-mc1.20.1.jar",
-      "size": 110663,
-      "sha256": "9f07cef7f8f43b36bd81ae34914ca979c26da5e23e141ea44b5bb122e0fc4b30",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.3.3/easy-friend-03-0.3.3-forge-mc1.20.1.jar"
+      "filename": "easy-friend-03-0.3.4-forge-mc1.20.1.jar",
+      "size": 111581,
+      "sha256": "51f8398c01c66211b0eff296042a2e3ef0904b58b4989ebf615bafa4c34db446",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.3.4/easy-friend-03-0.3.4-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-04",
