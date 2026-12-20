@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-compat-v0.3.21",
+  "release": "friend-player-damage-v0.3.22",
   "published": "2026-12-20",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.21",
+      "version": "0.3.22",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "适配森罗厨房、森罗酒馆及机械动力的真实工作方块交互、状态观察、按面投料取料；可选接入史诗战斗的伙伴骨架、武器动作与连招。完全自主可自行选择战斗目标，不受旧任务目标名单限制。",
+      "description": "新增默认开启的玩家攻击伙伴受伤开关；关闭后阻止玩家近战及可归属玩家的投射物、TaCZ枪弹伤害，环境与怪物伤害不变。设置由服务端按伙伴主人保存，离线有效。保留工作方块及史诗战斗适配。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；实测Cookery1.7.0、Tavern1.2.0、Create6.0.8、EpicFight20.15.4；史诗战斗可选，安装时需20.15.4或以上20.x版本。机器GUI、第三方武器特殊技能及全部整合包未逐一验证。",
+      "warning": "Forge1.20.1 / Java17；02豁免需同时更新02至0.2.1；史诗战斗可选，实测20.15.4。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.21-forge-mc1.20.1.jar",
-      "size": 226224,
-      "sha256": "eed19d46d61c4c1a1798a1b906ebaf9c1e3eec3116084f7c9d2071a13fdfc7a5",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-compat-v0.3.21/easy-mc-friend-0.3.21-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.22-forge-mc1.20.1.jar",
+      "size": 230068,
+      "sha256": "1056e66c4de25619ac7d172fc06bde26ceeabb50a2ae1e97a1a0455e6d7230dc",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-player-damage-v0.3.22/easy-mc-friend-0.3.22-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -45,22 +45,22 @@
     {
       "id": "friend-extension-02",
       "name": "02 · 随机同枪非致死单挑",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "随机同枪、双方50生命的非致死TaCZ单挑；从已加载枪池抽取，包括标准扩展枪包。临时练习枪和生命结束恢复。",
+      "description": "02单挑仅对实际参赛伙伴豁免玩家受伤开关，仍采用真实TaCZ命中计分、双方50生命和非致死输赢，退出后恢复保护。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "需主包0.3.18及TaCZ 1.1.4+ / Forge1.20.1。需有效API控制伙伴战术；训练枪自动供弹，不发放永久枪械。特殊脚本枪需实际验收。",
+      "warning": "需主包0.3.22及TaCZ1.1.4以上；主包与02客户端、服务端一起更新。",
       "type": "mod",
       "symbol": "⌖",
-      "filename": "easy-friend-02-0.2.0-forge-mc1.20.1.jar",
-      "size": 15129,
-      "sha256": "937117bf403f43ffd9c4579ecb169b7dbc550845d6fec8b0c8aca7185f131d7a",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-combat-tracks-v0.3.18/easy-friend-02-0.2.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-02-0.2.1-forge-mc1.20.1.jar",
+      "size": 15274,
+      "sha256": "94046b51e00fdf7dc6a93a76546d2f95b6353f40648c003c69bc062b444ef478",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-player-damage-v0.3.22/easy-friend-02-0.2.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-03",
