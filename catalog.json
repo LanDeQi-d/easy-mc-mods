@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-default-ammo-v0.3.20",
+  "release": "friend-compat-v0.3.21",
   "published": "2026-12-20",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.20",
+      "version": "0.3.21",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "加载TaCZ主模组时默认给伙伴一只通用创造无限弹药盒，保存在独立栏，不占27格背包。支持已存在伙伴补发、旧盒迁移、持久化及防重复发放。",
+      "description": "适配森罗厨房、森罗酒馆及机械动力的真实工作方块交互、状态观察、按面投料取料；可选接入史诗战斗的伙伴骨架、武器动作与连招。完全自主可自行选择战斗目标，不受旧任务目标名单限制。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；背包界面需07 0.1.2，TaCZ为可选依赖；未装TaCZ不发弹药盒。",
+      "warning": "Forge1.20.1 / Java17；实测Cookery1.7.0、Tavern1.2.0、Create6.0.8、EpicFight20.15.4；史诗战斗可选，安装时需20.15.4或以上20.x版本。机器GUI、第三方武器特殊技能及全部整合包未逐一验证。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.20-forge-mc1.20.1.jar",
-      "size": 209827,
-      "sha256": "e9fa5ba2030a1312d8831bcf1c04f9fa8eb86f10a951a228ff49e07867246986",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-default-ammo-v0.3.20/easy-mc-friend-0.3.20-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.21-forge-mc1.20.1.jar",
+      "size": 226224,
+      "sha256": "eed19d46d61c4c1a1798a1b906ebaf9c1e3eec3116084f7c9d2071a13fdfc7a5",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-compat-v0.3.21/easy-mc-friend-0.3.21-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -205,22 +205,22 @@
     {
       "id": "friend-extension-10",
       "name": "10 · 战术动作",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "调校滑铲接跳、回身跳与空中左右切向；再次按Shift取消滑铲保留惯性，加入落地滑铲按键缓冲、手部平滑过渡，保留手臂防漂移修复。",
+      "description": "加载史诗战斗时自动停用滑铲、飞扑、趴下和探头的输入、移动及姿态处理，避免两套动作系统冲突；未加载史诗战斗仍提供原有战术动作。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "主包0.3.13 / Forge1.20.1 / Java17。协议升级，客户端和服务端必须一起更新扩展10至0.3.0，替换旧文件；不能与0.2.x混用。保留碰撞与摔伤，无二段跳。",
+      "warning": "需要主包，客户端与服务端均更新。史诗战斗接管时扩展10有意停用，不再注册战术按键。",
       "type": "mod",
       "symbol": "➤",
-      "filename": "easy-friend-10-0.3.0-forge-mc1.20.1.jar",
-      "size": 42202,
-      "sha256": "debcde55c5263e245ace95bb5b064842f471c50997646f890037f9b29e05ff6c",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension10-v0.3.0/easy-friend-10-0.3.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-10-0.3.1-forge-mc1.20.1.jar",
+      "size": 42576,
+      "sha256": "1b3dbdd3bce6176472755b912be0048a1015592ce60f257c3562d54754c60a24",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-compat-v0.3.21/easy-friend-10-0.3.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-iris-04",
