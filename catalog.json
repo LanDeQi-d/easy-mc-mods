@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-combat-tracks-v0.3.18",
-  "published": "2026-12-19",
+  "release": "friend-vehicle-key-v0.3.19",
+  "published": "2026-12-20",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.18",
+      "version": "0.3.19",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "修复TaCZ创造无限弹药箱供弹、膛内最后一发、拔枪与拉栓状态；AI持枪攻击使用真实弹丸，保留手机、记忆与生存行为。",
+      "description": "新增伙伴自主乘车/下车/授权驾驶的动作解析、观察和提示，保留TaCZ无限箱修复与其他伙伴能力。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；TaCZ 1.1.4实测。创造箱须在伙伴背包或副手且匹配弹种；普通弹药仍需先装填。与新版02/03一起使用时双端更新主包。",
+      "warning": "Forge1.20.1 / Java17；车辆动作需03 0.3.1。自主动作依赖用户开启AI动作权限和自主模式；未获车内驾驶授权不能接管。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.18-forge-mc1.20.1.jar",
-      "size": 206939,
-      "sha256": "aafcda5cc2700b98e9d7cb91b286c3198ba629068869272cf2eccca5d1521332",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-combat-tracks-v0.3.18/easy-mc-friend-0.3.18-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.19-forge-mc1.20.1.jar",
+      "size": 207599,
+      "sha256": "d4853cedbfde6bda2692ec1eebe2ddaea74a3e23b93422ccb575ed730045ff30",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-vehicle-key-v0.3.19/easy-mc-friend-0.3.19-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -65,22 +65,22 @@
     {
       "id": "friend-extension-03",
       "name": "03 · 40款车与运动驾驶",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "40车型、半格跨步与更温和的键盘操控；新增独立维度的训练环、秋名山风格山道、纽北风格森林长环，含临时练习车和返回入口。",
+      "description": "新增车钥匙收放、自主乘车、玩家车内决定驾驶权，以及约2.4公里带少量缓弯的无限速高速；保留40车型、半格跨步及原三条赛道。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "需主包0.3.18 / Forge1.20.1 / Java17，双端更新并重启。赛道是原创压缩布局，非实地1:1复刻；只在独立维度生成，普通世界建筑不被改写。",
+      "warning": "需主包0.3.19；双端同时更新，车辆协议升级到3。钥匙只收起停稳无乘客的自有普通车辆；伙伴目标驾驶限32格内已加载位置，不是通用道路自动导航。",
       "type": "mod",
       "symbol": "▱",
-      "filename": "easy-friend-03-0.3.0-forge-mc1.20.1.jar",
-      "size": 93410,
-      "sha256": "5ea7b6784676294103e309b254955fbf59148dd081670bbd38f2286bbfa549b4",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-combat-tracks-v0.3.18/easy-friend-03-0.3.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-03-0.3.1-forge-mc1.20.1.jar",
+      "size": 110200,
+      "sha256": "c80bab8bc08c3252954b18a794ae835940ec79838ed114b55f9650f3ad17f912",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-vehicle-key-v0.3.19/easy-friend-03-0.3.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-04",
