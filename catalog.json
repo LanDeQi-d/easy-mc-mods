@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension03-v0.3.5",
+  "release": "friend-default-ammo-v0.3.20",
   "published": "2026-12-20",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.19",
+      "version": "0.3.20",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "新增伙伴自主乘车/下车/授权驾驶的动作解析、观察和提示，保留TaCZ无限箱修复与其他伙伴能力。",
+      "description": "加载TaCZ主模组时默认给伙伴一只通用创造无限弹药盒，保存在独立栏，不占27格背包。支持已存在伙伴补发、旧盒迁移、持久化及防重复发放。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；车辆动作需03 0.3.1。自主动作依赖用户开启AI动作权限和自主模式；未获车内驾驶授权不能接管。",
+      "warning": "Forge1.20.1 / Java17；背包界面需07 0.1.2，TaCZ为可选依赖；未装TaCZ不发弹药盒。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.19-forge-mc1.20.1.jar",
-      "size": 207599,
-      "sha256": "d4853cedbfde6bda2692ec1eebe2ddaea74a3e23b93422ccb575ed730045ff30",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-vehicle-key-v0.3.19/easy-mc-friend-0.3.19-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.20-forge-mc1.20.1.jar",
+      "size": 209827,
+      "sha256": "e9fa5ba2030a1312d8831bcf1c04f9fa8eb86f10a951a228ff49e07867246986",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-default-ammo-v0.3.20/easy-mc-friend-0.3.20-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -145,22 +145,22 @@
     {
       "id": "friend-extension-07",
       "name": "07 · 右键伙伴互动",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "右键管理自己的伙伴：27 格持久背包、六个装备位、任务切换与拾取。",
+      "description": "伙伴背包新增独立弹药盒栏，普通背包仍为27格；支持取放、Shift转移及专用物品过滤。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "已修复正式环境继承方法映射；请同时升级主模组与所有已安装扩展。只允许主人近距离管理。需要 Forge 主模组 0.3.1；化学与近战按钮需 08、06。",
+      "warning": "需主包0.3.20；主包和07均需双端更新。界面槽位布局已改变，不混用旧版。",
       "type": "mod",
       "symbol": "▣",
-      "filename": "easy-friend-07-0.1.1-forge-mc1.20.1.jar",
-      "size": 17851,
-      "sha256": "d4ac2e972967186c102d8947925a9a1d22c9626c27356c758a347413a87345c9",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/v0.3.4/easy-friend-07-0.1.1-forge-mc1.20.1.jar"
+      "filename": "easy-friend-07-0.1.2-forge-mc1.20.1.jar",
+      "size": 18814,
+      "sha256": "7b7f847a0480953543f7b664a53f5ba6e32f582c4f4d5ed6cee1a394cccafef8",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-default-ammo-v0.3.20/easy-friend-07-0.1.2-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-08",
