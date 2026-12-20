@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-epic-item-v0.3.23",
+  "release": "friend-owner-respawn-v0.3.24",
   "published": "2026-12-20",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.23",
+      "version": "0.3.24",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "新增默认开启的“仅史诗物品使用史诗动作”设置：开启时仅主手持有epicfight物品启用，关闭后普通非枪械物品也能用。设置即时保存并同步给所有观察玩家，战斗中切换自动清理旧连招；TaCZ继续独立射击。",
+      "description": "玩家死亡后保留原伙伴并保护等待，复活后同维度或跨维度安全召回，保留装备、背包和独立弹药栏；无安全落脚点继续重试，旧AI回复作废。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；史诗战斗可选，实测20.15.4；主包网络协议升为5，客户端/服务端一起更新。02、03、07等扩展版本不变。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；史诗战斗可选，实测20.15.4。客户端/服务端一起更新。02、03、07等扩展不变；不会复活此前已死亡的伙伴。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.23-forge-mc1.20.1.jar",
-      "size": 235247,
-      "sha256": "8fbb7ef97e44cca872a5d00baf8be1b4a84bc9f14e72514abbe699bf1a91aea2",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-epic-item-v0.3.23/easy-mc-friend-0.3.23-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.24-forge-mc1.20.1.jar",
+      "size": 236801,
+      "sha256": "28ac14c9ceff7c64bfea032651ea296aa13a15b2cae134e442ea0ac4b6b81d59",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-owner-respawn-v0.3.24/easy-mc-friend-0.3.24-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
