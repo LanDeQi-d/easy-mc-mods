@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-owner-respawn-v0.3.24",
-  "published": "2026-12-20",
+  "release": "friend-chat-preferences-v0.3.25",
+  "published": "2026-12-21",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.24",
+      "version": "0.3.25",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "玩家死亡后保留原伙伴并保护等待，复活后同维度或跨维度安全召回，保留装备、背包和独立弹药栏；无安全落脚点继续重试，旧AI回复作废。",
+      "description": "新增对话设置：可选单人世界普通聊天直接发给伙伴；默认开启新消息优先，取消旧请求和任务并重新观察，关闭后排队。保留死亡等待与安全召回。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；史诗战斗可选，实测20.15.4。客户端/服务端一起更新。02、03、07等扩展不变；不会复活此前已死亡的伙伴。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；客户端/服务端一起更新。聊天栏直聊仅未开放局域网的单人世界生效，默认关闭；其他扩展不变。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.24-forge-mc1.20.1.jar",
-      "size": 236801,
-      "sha256": "28ac14c9ceff7c64bfea032651ea296aa13a15b2cae134e442ea0ac4b6b81d59",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-owner-respawn-v0.3.24/easy-mc-friend-0.3.24-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.25-forge-mc1.20.1.jar",
+      "size": 239502,
+      "sha256": "811b18860e67c5a00776c173a344afe6f40053b77b3c9d7bb0af1de146f86f64",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-chat-preferences-v0.3.25/easy-mc-friend-0.3.25-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
