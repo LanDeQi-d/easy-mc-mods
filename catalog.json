@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-chat-preferences-v0.3.25",
+  "release": "friend-nevada75-v0.3.6",
   "published": "2026-12-21",
   "entries": [
     {
@@ -65,22 +65,22 @@
     {
       "id": "friend-extension-03",
       "name": "03 · 40款车与运动驾驶",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "上车始终自动切换到车后第三人称，即使关闭运动镜头；下车恢复上车前的视角，保留车内手机和钥匙纹理修复。",
+      "description": "75款现实车型，保留原编号，新增内华达风格沙漠赛道及大坝、红岩、钢桥、隧道、铁路与废弃加油站。原创参数化车身与游戏调校。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "需主包0.3.19；双端更新03并重启。C键仍可调整镜头效果，F5手动视角切换保留。",
+      "warning": "Forge1.20.1 / Java17；需要主包0.3.19+，建议0.3.25；联机双方一起更新03。新赛道在独立维度分批生成，不覆盖原世界。",
       "type": "mod",
       "symbol": "▱",
-      "filename": "easy-friend-03-0.3.5-forge-mc1.20.1.jar",
-      "size": 111590,
-      "sha256": "ec9b04cdd1af84de6b0f726cc3c0a1f400c7355cf956d130ab5a37bbfbf5a3ca",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension03-v0.3.5/easy-friend-03-0.3.5-forge-mc1.20.1.jar"
+      "filename": "easy-friend-03-0.3.6-forge-mc1.20.1.jar",
+      "size": 117411,
+      "sha256": "dc56b6fbf1e907be3f4c0ed194614176913032dd75f8b000cbf776a79d83150a",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-nevada75-v0.3.6/easy-friend-03-0.3.6-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-04",

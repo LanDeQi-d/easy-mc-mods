@@ -1,3 +1,55 @@
+## 最新更新：扩展03 0.3.6：75款现实车型与内华达风格赛道
+
+车库扩为75款。保留原40款的编号0–39与存档/钥匙兼容，追加35款编号40–74；各有车身比例、灯组、格栅、尾翼及驱动/动力/质量/抓地/制动调校。车辆采用原创参数化多边形建模，驾驶值为游戏调校，不是厂家实测或授权精模。
+
+赛道菜单新增“内华达风格 · 赤岩大坝”：原创沙漠路线，红岩峡谷、沙地、仙人掌、钢桥、大坝与蓄水区、隧道照明、铁路货场、废弃加油站、汽车旅馆和太阳能场。参考内华达场景特色，不复刻原作地图/素材。所有景物避开路面和至少4格行车净空；路线有宽缓弯、起伏和下坡直道。
+
+入口：伙伴手机 → 03车库 → 赛道/练习场，或 `/friend game03 course nevada 40`。车库可选全部75款，`/friend game03 spawn 74` 创建最后一款。生存造车仍消耗原材料，赛道提供临时练习车。新赛道只在独立维度生成，首次会显示进度，可以stop取消，返回入口功能保留。不改写原世界建筑。
+
+保留伙伴乘车/授权驾驶、车钥匙、第三人称运动镜头、手刹、半格通过及原赛道。新赛道首次生成包含较多景物，需要等待；其物理驾驶沿用现有03实现。
+
+验证：78项单元测试、141项真实Forge回归、正式拆分JAR映射引用检查。覆盖75款车身几何/驾驶稳定性、全部车型训练赛道净空、路面坡度与连续性、内华达地标/行车净空、生成量上界、旧方块保护和钥匙存取。本次未做完整整合包图形客户端人工验收。
+
+仅03升级为0.3.6；主包保留刚发布的0.3.25（含对话开关与新消息优先），其他扩展保持原版。Forge1.20.1 / Java17，联机客户端和服务端均请更新03，重启生效。
+
+新增车型：
+40: Aston Martin DBS Superleggera
+41: Pagani Huayra BC
+42: Pagani Zonda R
+43: Bugatti Divo
+44: Bugatti Veyron 16.4
+45: Koenigsegg Regera
+46: Koenigsegg CCXR
+47: Ferrari F40
+48: Ferrari F50
+49: Ferrari Enzo
+50: Ferrari SF90 Stradale
+51: Lamborghini Aventador SVJ
+52: Lamborghini Revuelto
+53: Lamborghini Diablo VT
+54: Porsche Carrera GT
+55: Porsche 918 Spyder
+56: Porsche Taycan Turbo S
+57: McLaren F1
+58: McLaren Speedtail
+59: Chevrolet Corvette Z06 C8
+60: Ford GT 2017
+61: Dodge Viper ACR
+62: Nissan Skyline GT-R R34
+63: Nissan Silvia S15 Spec-R
+64: Honda NSX-R NA2
+65: Mazda MX-5 ND
+66: BMW M4 Competition G82
+67: BMW M5 CS F90
+68: Audi R8 V10 Plus
+69: Lexus LFA
+70: Lotus Emira
+71: Toyota GR Yaris
+72: Hyundai Elantra N
+73: Cadillac CT5-V Blackwing
+74: Rimac Nevera
+
+
 ## 最新更新：主包0.3.25：聊天入口与新消息优先
 
 在 `/friend setting` 新增「对话」页；本机网页设置也提供相同开关，保存后立即生效。
