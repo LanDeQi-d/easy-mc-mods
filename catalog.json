@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-storage-no-loot-v0.3.27",
+  "release": "friend-tacz-reload-v0.3.28",
   "published": "2026-12-22",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.27",
+      "version": "0.3.28",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "修复手机收起触发07背包扩展掉落装备、背包及弹药栏的问题。收起时不生成掉落，呼出仍保留物品；正常移除掉落不变。",
+      "description": "修复TaCZ物品栏取弹和伙伴换弹：实时读取背包、独立弹药栏和副手，有限弹药真实换弹扣弹，等待换弹状态，修正开膛待击枪余弹判断。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；兼容07 0.1.2，03仍为0.3.6。客户端/服务端一起更新主包；旧版本已经产生的掉落不会自动删除。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；验证TaCZ1.1.4、1.1.7-hotfix2及EpicFight20.15.4。客户端/服务端一起更新主包；03仍0.3.6、07仍0.1.2。第三方枪包脚本需分别验证。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.27-forge-mc1.20.1.jar",
-      "size": 245099,
-      "sha256": "7beaa5cfef629aa0de9f1d4fb140173c13ece30c46ebb31f9d02862f99184ab1",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-storage-no-loot-v0.3.27/easy-mc-friend-0.3.27-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.28-forge-mc1.20.1.jar",
+      "size": 248224,
+      "sha256": "0c375e5dea9037f09faca400de15fe9f70ab1b537dbdc13a51d5bbee2b6d2708",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-tacz-reload-v0.3.28/easy-mc-friend-0.3.28-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
