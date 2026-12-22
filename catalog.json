@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-companion-storage-v0.3.26",
+  "release": "friend-storage-no-loot-v0.3.27",
   "published": "2026-12-22",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.26",
+      "version": "0.3.27",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "手机可在4格内收起伙伴，保存完整装备、背包与独立弹药栏；收起后仍能API聊天，手机可在安全位置再次呼出同一伙伴。保留对话设置及死亡召回。",
+      "description": "修复手机收起触发07背包扩展掉落装备、背包及弹药栏的问题。收起时不生成掉落，呼出仍保留物品；正常移除掉落不变。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；客户端/服务端一起更新主包。收起数据位于世界data/easy_friend_storage.dat，随存档备份。03仍为0.3.6。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；兼容07 0.1.2，03仍为0.3.6。客户端/服务端一起更新主包；旧版本已经产生的掉落不会自动删除。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.26-forge-mc1.20.1.jar",
-      "size": 244916,
-      "sha256": "22383d9605b20a77300b1e310f1fc686ca1055ea4563810cc777e608a497ae9d",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-companion-storage-v0.3.26/easy-mc-friend-0.3.26-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.27-forge-mc1.20.1.jar",
+      "size": 245099,
+      "sha256": "7beaa5cfef629aa0de9f1d4fb140173c13ece30c46ebb31f9d02862f99184ab1",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-storage-no-loot-v0.3.27/easy-mc-friend-0.3.27-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
