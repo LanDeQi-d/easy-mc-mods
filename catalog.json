@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-tacz-reload-v0.3.28",
-  "published": "2026-12-22",
+  "release": "friend-api-diagnostics-v0.3.29",
+  "published": "2026-12-23",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.28",
+      "version": "0.3.29",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "修复TaCZ物品栏取弹和伙伴换弹：实时读取背包、独立弹药栏和副手，有限弹药真实换弹扣弹，等待换弹状态，修正开膛待击枪余弹判断。",
+      "description": "API失败时显示HTTP状态和已知业务错误码，区分认证、账户额度、模型权限、限流、网络与响应格式；不会显示密钥或原始响应。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；验证TaCZ1.1.4、1.1.7-hotfix2及EpicFight20.15.4。客户端/服务端一起更新主包；03仍0.3.6、07仍0.1.2。第三方枪包脚本需分别验证。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；属于诊断更新，未验证用户账号实时调用。保留0.3.28换弹修复、手机收起无掉落。03仍0.3.6、07仍0.1.2。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.28-forge-mc1.20.1.jar",
-      "size": 248224,
-      "sha256": "0c375e5dea9037f09faca400de15fe9f70ab1b537dbdc13a51d5bbee2b6d2708",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-tacz-reload-v0.3.28/easy-mc-friend-0.3.28-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.29-forge-mc1.20.1.jar",
+      "size": 251919,
+      "sha256": "f8488a8c6b4066d7301838ebc3799f5fdc25616f28393def873e53620da4ba06",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-api-diagnostics-v0.3.29/easy-mc-friend-0.3.29-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
