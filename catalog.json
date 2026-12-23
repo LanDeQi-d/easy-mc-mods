@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-api-direct-v0.3.32",
+  "release": "friend-api-ipv4-v0.3.33",
   "published": "2026-12-23",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.32",
+      "version": "0.3.33",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "API默认改为直连，不查询或依赖系统代理；仍可手动选择自动/手动代理。真实无密钥DIRECT检查收到GLM HTTP401，保留可调等待与全部伙伴功能。",
+      "description": "按游戏实际Java复现并修复IPv6优先建立连接超时；API客户端优先IPv4，保留IPv6、TLS校验、可取消完整超时及默认直连。无密钥检查与模型请求共用传输。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；旧配置未保存模式时自动直连，已保存模式请在网络页切换。未验证带账号的游戏长请求。03仍0.3.6、07仍0.1.2。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；已用游戏Java17.0.15和原IPv6参数验证直连HTTP401，未做带账号的游戏长请求；03仍0.3.6、07仍0.1.2。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.32-forge-mc1.20.1.jar",
-      "size": 261999,
-      "sha256": "9c18991f527bd43c9a7e962bf9682050ca83e6d08f3aadbfac7bd0160fef8f99",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-api-direct-v0.3.32/easy-mc-friend-0.3.32-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.33-forge-mc1.20.1.jar",
+      "size": 265959,
+      "sha256": "f1eae221afad22c298af18982c44f115e539c1c65420ed46b406b6d3050ba2d0",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-api-ipv4-v0.3.33/easy-mc-friend-0.3.33-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
