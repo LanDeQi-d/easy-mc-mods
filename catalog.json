@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-api-diagnostics-v0.3.29",
+  "release": "friend-api-timeout-v0.3.30",
   "published": "2026-12-23",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.29",
+      "version": "0.3.30",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "API失败时显示HTTP状态和已知业务错误码，区分认证、账户额度、模型权限、限流、网络与响应格式；不会显示密钥或原始响应。",
+      "description": "API聊天等待改为默认300秒，可在对话页调整；完整正文读取也有截止时间。取消或超时释放任务执行器，不自动重试，保留响应大小上限。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；属于诊断更新，未验证用户账号实时调用。保留0.3.28换弹修复、手机收起无掉落。03仍0.3.6、07仍0.1.2。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；超时1–1800秒，网络持续不可用或回复超过设置时间仍可能失败。本次仅本机模拟测试，无新增用户账号调用。03仍0.3.6、07仍0.1.2。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.29-forge-mc1.20.1.jar",
-      "size": 251919,
-      "sha256": "f8488a8c6b4066d7301838ebc3799f5fdc25616f28393def873e53620da4ba06",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-api-diagnostics-v0.3.29/easy-mc-friend-0.3.29-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.30-forge-mc1.20.1.jar",
+      "size": 254441,
+      "sha256": "2d18b32a873e62bc4c9d369ec37b1addfb86876fca504810b1eb45323b640f47",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-api-timeout-v0.3.30/easy-mc-friend-0.3.30-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
