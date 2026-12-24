@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-stair-targets-v0.3.35",
+  "release": "friend-task-status-v0.3.36",
   "published": "2026-12-24",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.35",
+      "version": "0.3.36",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "修复AI把楼梯、半砖方块坐标当作脚部坐标导致移动终点碰撞；按实际表面寻路，修正下楼到达高度判定。",
+      "description": "手机当前任务与历史动作结果分离；加载后旧错误归档，新计划不继承旧失败，新增可换行滚动的任务详情。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；保留墙体、低顶、无支撑和不可达拒绝；未执行完整整合包客户端人工验收。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；保留0.3.35楼梯修复，此次修复经确认的历史状态误显示，不声称重现新的下楼失败。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.35-forge-mc1.20.1.jar",
-      "size": 275728,
-      "sha256": "36c70c481b5fefca051de8335b783c538f79b819a13c5ba9603b1119b8a19af4",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-stair-targets-v0.3.35/easy-mc-friend-0.3.35-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.36-forge-mc1.20.1.jar",
+      "size": 276672,
+      "sha256": "e02cea8a894c8e021825e7175ca34c7541ab537211df5afaa7937ff2db1d76f1",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-task-status-v0.3.36/easy-mc-friend-0.3.36-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
