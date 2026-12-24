@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-interactions-v0.3.34",
+  "release": "friend-stair-targets-v0.3.35",
   "published": "2026-12-24",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.34",
+      "version": "0.3.35",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "通用方块/实体/物品右键，主副手与临时空手；寻路自动开木门和1格跨步；通用机器接口取放。",
+      "description": "修复AI把楼梯、半砖方块坐标当作脚部坐标导致移动终点碰撞；按实际表面寻路，修正下楼到达高度判定。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；铁门仍需红石，客户端专用界面和持续蓄力未通用实现；并非所有模组完整兼容。",
+      "warning": "Forge1.20.1 / Java17；网络协议5；保留墙体、低顶、无支撑和不可达拒绝；未执行完整整合包客户端人工验收。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.34-forge-mc1.20.1.jar",
-      "size": 272241,
-      "sha256": "2ecc74f7e20a0e9d2e0b7e086868a79d1b9654ec446a3df919200b278fead1e7",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-interactions-v0.3.34/easy-mc-friend-0.3.34-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.35-forge-mc1.20.1.jar",
+      "size": 275728,
+      "sha256": "36c70c481b5fefca051de8335b783c538f79b819a13c5ba9603b1119b8a19af4",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-stair-targets-v0.3.35/easy-mc-friend-0.3.35-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
