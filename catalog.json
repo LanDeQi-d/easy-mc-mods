@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-companion-damage-v0.3.37",
+  "release": "friend-remote-work-v0.3.38",
   "published": "2026-12-26",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.37",
+      "version": "0.3.38",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "设置新增默认开启的伙伴受伤总开关；关闭阻止玩家、怪物和环境伤害，和玩家攻击开关独立保存；02单挑仍忽略两项开关。",
+      "description": "统一远程伙伴查找；移动区块锚点扩展周围3×3；远目标分段步行，接近后交互；连续计划扩展到32步。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议5；原伙伴、背包和API配置保留；原生与本机网页设置均可调整；未执行完整客户端人工验收。",
+      "warning": "Forge1.20.1 / Java17；网络协议6（客户端与服务器需同步更新）；依赖在线玩家和运行中的服务器；无路、越界、未加载失败及权限拒绝仍停止；未做完整整合包客户端验收。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.37-forge-mc1.20.1.jar",
-      "size": 277237,
-      "sha256": "e4622ee092bcd5b36b695da79b9b902b97c7be2cb67c4e754de02998dcfee445",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-companion-damage-v0.3.37/easy-mc-friend-0.3.37-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.38-forge-mc1.20.1.jar",
+      "size": 282141,
+      "sha256": "7a3595b05222d8a1bab792b73695bb03e12a15371c58db1582a0d60e0a182e82",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-remote-work-v0.3.38/easy-mc-friend-0.3.38-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
