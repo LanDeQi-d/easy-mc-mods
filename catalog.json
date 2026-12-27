@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-memes-backpacks-v0.3.39",
+  "release": "friend-meme-autonomy-v0.3.40",
   "published": "2026-12-27",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.39",
+      "version": "0.3.40",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "API伙伴本体：精妙背包真实取放、国味食物与配方、酒馆成熟葡萄剪刀采收，保留原有能力。",
+      "description": "API伙伴本体：直接读取并取用精妙背包装备、食物、工具和合成材料；扩展物品执行接口。",
       "requires": [],
       "warning": "Forge1.20.1 / Java17；网络协议6（客户端与服务器需同步更新）；依赖在线玩家和运行中的服务器；无路、越界、未加载失败及权限拒绝仍停止；未做完整整合包客户端验收。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.39-forge-mc1.20.1.jar",
-      "size": 292002,
-      "sha256": "8e4a0848fa9e79fa4ca44a463fad192fefe5db41d68b367da20fa88d3f226cd2",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-memes-backpacks-v0.3.39/easy-mc-friend-0.3.39-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.40-forge-mc1.20.1.jar",
+      "size": 298843,
+      "sha256": "ebd10480e0c7f66865b7f3acd393d4a65b2dbee8b7b74a0e61987f93deb88720",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-meme-autonomy-v0.3.40/easy-mc-friend-0.3.40-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -409,22 +409,22 @@
     {
       "id": "friend-extension-13",
       "name": "13 · 是不是梗王？",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "289份逐项编写的主题玩法、自然宝箱额外掉落、首次进世界发梗王手机、45格仓库与成就单次领奖。",
+      "description": "289种梗物品支持AI自主检查、使用、答题；真实伙伴效果、材料与冷却，保留手机、成就和箱子掉落。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "Forge1.20.1 / 主包0.3.38+；双端安装。原创主题演绎，不是全网梗全集，不含原音乐/配音。",
+      "warning": "Forge1.20.1 / 主包0.3.40+；双端安装。原创主题演绎，不是全网梗全集，不含原音乐/配音。",
       "type": "mod",
       "symbol": "◇",
-      "filename": "easy-friend-13-0.2.0-forge-mc1.20.1.jar",
-      "size": 583901,
-      "sha256": "9f01d5e1f4d224c3897abfd575e19567e3c6e1c9f02f00288d47d6b939416333",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-memes-backpacks-v0.3.39/easy-friend-13-0.2.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-13-0.3.0-forge-mc1.20.1.jar",
+      "size": 599215,
+      "sha256": "2145d410993de3a3978319664725cc779b752b4db4a4cad2c3f3c0bb35ef22e9",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-meme-autonomy-v0.3.40/easy-friend-13-0.3.0-forge-mc1.20.1.jar"
     }
   ]
 }
