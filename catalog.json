@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-remote-work-v0.3.38",
-  "published": "2026-12-26",
+  "release": "friend-extension12-v0.1.0",
+  "published": "2026-12-27",
   "entries": [
     {
       "id": "friend-forge-1201",
@@ -385,6 +385,26 @@
       "size": 17251,
       "sha256": "838618713cd52fc982eeabe999b3fff3f8c77ad25cea32daa6ef522df2b60985",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/ime-fix-v0.1.0/easy-ime-fix-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-12",
+      "name": "12 · 语音聊天？！",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "按、键呼出本地语音听写；停止后可编辑并确认发送给伙伴，取消不发送。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "Forge1.20.1 / 主包0.3.38+；仅客户端安装。需Windows默认麦克风和对应语言桌面听写引擎。音频不发给伙伴API，文字确认后才发送；未做真实录音验收。",
+      "type": "mod",
+      "symbol": "◉",
+      "filename": "easy-friend-12-0.1.0-forge-mc1.20.1.jar",
+      "size": 16641,
+      "sha256": "8433d9e10bcff28b3e1c0983c264e989a3aa0f685dbff72449c3ff9276b676c2",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension12-v0.1.0/easy-friend-12-0.1.0-forge-mc1.20.1.jar"
     }
   ]
 }
