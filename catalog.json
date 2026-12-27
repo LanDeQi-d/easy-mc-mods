@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension12-v0.1.0",
+  "release": "friend-extension13-v0.1.0",
   "published": "2026-12-27",
   "entries": [
     {
@@ -405,6 +405,26 @@
       "size": 16641,
       "sha256": "8433d9e10bcff28b3e1c0983c264e989a3aa0f685dbff72449c3ff9276b676c2",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension12-v0.1.0/easy-friend-12-0.1.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-13",
+      "name": "13 · 是不是梗王？",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "289款2025–2026梗百科投稿主题物品，16类功能、耐久冷却、独立创造栏、合成与来源收藏手册。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "Forge1.20.1 / 主包0.3.38+；双端安装。首版按可核对投稿主题整理，不是全网所有梗；不含原视频、配音或音乐。",
+      "type": "mod",
+      "symbol": "◇",
+      "filename": "easy-friend-13-0.1.0-forge-mc1.20.1.jar",
+      "size": 373170,
+      "sha256": "6467d134e5ef673232965cf00134f179816d0efbcd04679fe6e26a95f8f3770f",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension13-v0.1.0/easy-friend-13-0.1.0-forge-mc1.20.1.jar"
     }
   ]
 }
