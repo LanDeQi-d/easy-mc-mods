@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-extension13-v0.1.0",
+  "release": "friend-memes-backpacks-v0.3.39",
   "published": "2026-12-27",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.38",
+      "version": "0.3.39",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "统一远程伙伴查找；移动区块锚点扩展周围3×3；远目标分段步行，接近后交互；连续计划扩展到32步。",
+      "description": "API伙伴本体：精妙背包真实取放、国味食物与配方、酒馆成熟葡萄剪刀采收，保留原有能力。",
       "requires": [],
       "warning": "Forge1.20.1 / Java17；网络协议6（客户端与服务器需同步更新）；依赖在线玩家和运行中的服务器；无路、越界、未加载失败及权限拒绝仍停止；未做完整整合包客户端验收。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.38-forge-mc1.20.1.jar",
-      "size": 282141,
-      "sha256": "7a3595b05222d8a1bab792b73695bb03e12a15371c58db1582a0d60e0a182e82",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-remote-work-v0.3.38/easy-mc-friend-0.3.38-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.39-forge-mc1.20.1.jar",
+      "size": 292002,
+      "sha256": "8e4a0848fa9e79fa4ca44a463fad192fefe5db41d68b367da20fa88d3f226cd2",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-memes-backpacks-v0.3.39/easy-mc-friend-0.3.39-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -409,22 +409,22 @@
     {
       "id": "friend-extension-13",
       "name": "13 · 是不是梗王？",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "289款2025–2026梗百科投稿主题物品，16类功能、耐久冷却、独立创造栏、合成与来源收藏手册。",
+      "description": "289份逐项编写的主题玩法、自然宝箱额外掉落、首次进世界发梗王手机、45格仓库与成就单次领奖。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "Forge1.20.1 / 主包0.3.38+；双端安装。首版按可核对投稿主题整理，不是全网所有梗；不含原视频、配音或音乐。",
+      "warning": "Forge1.20.1 / 主包0.3.38+；双端安装。原创主题演绎，不是全网梗全集，不含原音乐/配音。",
       "type": "mod",
       "symbol": "◇",
-      "filename": "easy-friend-13-0.1.0-forge-mc1.20.1.jar",
-      "size": 373170,
-      "sha256": "6467d134e5ef673232965cf00134f179816d0efbcd04679fe6e26a95f8f3770f",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension13-v0.1.0/easy-friend-13-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-13-0.2.0-forge-mc1.20.1.jar",
+      "size": 583901,
+      "sha256": "9f01d5e1f4d224c3897abfd575e19567e3c6e1c9f02f00288d47d6b939416333",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-memes-backpacks-v0.3.39/easy-friend-13-0.2.0-forge-mc1.20.1.jar"
     }
   ]
 }
