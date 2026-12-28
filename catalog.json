@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-skills14-hunter-v0.3.41",
+  "release": "friend-2023-2026-skills-v0.3.42",
   "published": "2026-12-28",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.41",
+      "version": "0.3.42",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "API伙伴本体：猎人难度选择入口、技能AI动作协议和等待定时技能完成的任务队列；保留现有兼容。",
+      "description": "API伙伴本体：手机搜索命令、高级技能AI协议及等待定时动作完成的任务队列，保留现有物品/模组兼容。",
       "requires": [],
-      "warning": "Forge1.20.1 / Java17；网络协议6（客户端与服务器需同步更新）；依赖在线玩家和运行中的服务器；无路、越界、未加载失败及权限拒绝仍停止；未做完整整合包客户端验收。",
+      "warning": "Forge1.20.1；客户端/服务端一起更新。在线AI仍需要用户配置自己的API。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.41-forge-mc1.20.1.jar",
-      "size": 299427,
-      "sha256": "aeb3bc11f0a3a3af586736816161dd50f4b6b5a32155d5dede5be27008e8b864",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-skills14-hunter-v0.3.41/easy-mc-friend-0.3.41-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.42-forge-mc1.20.1.jar",
+      "size": 299443,
+      "sha256": "8ba2494fbcd7d115c2b59b554fa75d7151c81abea36aee791fd4d415d7714c9a",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-2023-2026-skills-v0.3.42/easy-mc-friend-0.3.42-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -356,17 +356,17 @@
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "伙伴猎人：X/Y追踪、隐藏Z，简单/普通/困难/极限/地狱/病娇六档难度；目视追赶和未知Z搜索。",
+      "description": "伙伴猎人：模型只接收玩家X/Y，隐藏Z；简单、普通、困难、极限、地狱、病娇六档。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "主包0.3.41+；双端安装。隐藏Z不发送API，目视内正常追赶；难度不修改存档规则。",
+      "warning": "主包0.3.41+；双端安装。X/Y是东西坐标与高度；目视时正常追赶，不向模型泄漏玩家隐藏Z。",
       "type": "mod",
       "symbol": "⌖",
       "filename": "easy-friend-11-0.2.0-forge-mc1.20.1.jar",
       "size": 20195,
-      "sha256": "1b27d9ff9e5aed71daec61d60124a0c67f44fc13c045bcd6f7457540684058ee",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-skills14-hunter-v0.3.41/easy-friend-11-0.2.0-forge-mc1.20.1.jar"
+      "sha256": "bc2e17d3a9231a1e593828e693c5e45f8446005ea374cd013c2a47cd39812db3",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-2023-2026-skills-v0.3.42/easy-friend-11-0.2.0-forge-mc1.20.1.jar"
     },
     {
       "id": "ime-fix-forge-1201",
@@ -409,42 +409,42 @@
     {
       "id": "friend-extension-13",
       "name": "13 · 是不是梗王？",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "294种梗物品：新增夏天Y质问、五歌左下角情报、赵子龙入库；玩家及伙伴均可使用，保留手机与战利品。",
+      "description": "2023–2026公开投稿主题：746件物品、736个已核实投稿来源；手机搜索、收藏与成就领奖、伙伴自主使用。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "Forge1.20.1 / 主包0.3.40+；双端安装。原创主题演绎，不是全网梗全集，不含原音乐/配音。",
+      "warning": "双端安装；不是全网或视频内部所有细分梗全集。投稿年份与起源年份不同；无原音视频。",
       "type": "mod",
       "symbol": "◇",
-      "filename": "easy-friend-13-0.3.1-forge-mc1.20.1.jar",
-      "size": 616081,
-      "sha256": "49802e852a3824f38089a28137c76104b5e4fe6a0936c2a14a3385628b6b1d3c",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension13-v0.3.1/easy-friend-13-0.3.1-forge-mc1.20.1.jar"
+      "filename": "easy-friend-13-0.4.0-forge-mc1.20.1.jar",
+      "size": 1461433,
+      "sha256": "ae22fc1ee27eacb7cc5710ec9c647bce8a7c2ab507d86e2a63b925bc8b15ae33",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-2023-2026-skills-v0.3.42/easy-friend-13-0.4.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-14",
       "name": "14 · 这技能有劲",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "为自己和伙伴分别设计技能与定时动作，游戏内编辑及.ezskill导入导出，伙伴AI可自主选择释放。",
+      "description": "这技能有劲：自己/伙伴技能、伤害与CD、高级范围/多段/消耗/条件，以及14关节关键帧和.ezskill文件。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "Forge1.20.1 / 主包0.3.41+；双端安装。组合原版动作与效果，不是任意骨骼关键帧编辑器；专用文件不是加密。",
+      "warning": "主包0.3.41+；双端安装。14关节针对原版PlayerModel，不保证第三方替换渲染器兼容；文件不是加密，不执行脚本。",
       "type": "mod",
       "symbol": "⌖",
-      "filename": "easy-friend-14-0.1.0-forge-mc1.20.1.jar",
-      "size": 32120,
-      "sha256": "9e2d1a00a8c58fdaa246941957e12a4631a059bd0889a5d7f7fab3d08c4e6337",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-skills14-hunter-v0.3.41/easy-friend-14-0.1.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-14-0.2.0-forge-mc1.20.1.jar",
+      "size": 70323,
+      "sha256": "ceb0cfabd7743799b461c8e0f5197a834dddc859d55b961ce0bfa09ab94b40d8",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-2023-2026-skills-v0.3.42/easy-friend-14-0.2.0-forge-mc1.20.1.jar"
     }
   ]
 }
