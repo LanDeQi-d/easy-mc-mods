@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-meme-autonomy-v0.3.40",
-  "published": "2026-12-27",
+  "release": "friend-extension13-v0.3.1",
+  "published": "2026-12-28",
   "entries": [
     {
       "id": "friend-forge-1201",
@@ -409,22 +409,22 @@
     {
       "id": "friend-extension-13",
       "name": "13 · 是不是梗王？",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "289种梗物品支持AI自主检查、使用、答题；真实伙伴效果、材料与冷却，保留手机、成就和箱子掉落。",
+      "description": "294种梗物品：新增夏天Y质问、五歌左下角情报、赵子龙入库；玩家及伙伴均可使用，保留手机与战利品。",
       "requires": [
         "friend-forge-1201"
       ],
       "warning": "Forge1.20.1 / 主包0.3.40+；双端安装。原创主题演绎，不是全网梗全集，不含原音乐/配音。",
       "type": "mod",
       "symbol": "◇",
-      "filename": "easy-friend-13-0.3.0-forge-mc1.20.1.jar",
-      "size": 599215,
-      "sha256": "2145d410993de3a3978319664725cc779b752b4db4a4cad2c3f3c0bb35ef22e9",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-meme-autonomy-v0.3.40/easy-friend-13-0.3.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-13-0.3.1-forge-mc1.20.1.jar",
+      "size": 616081,
+      "sha256": "49802e852a3824f38089a28137c76104b5e4fe6a0936c2a14a3385628b6b1d3c",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-extension13-v0.3.1/easy-friend-13-0.3.1-forge-mc1.20.1.jar"
     }
   ]
 }
