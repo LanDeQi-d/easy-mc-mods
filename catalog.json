@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-2023-2026-skills-v0.3.42",
-  "published": "2026-12-28",
+  "release": "friend-memes746-currency15-v0.3.43",
+  "published": "2026-12-29",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.42",
+      "version": "0.3.43",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "API伙伴本体：手机搜索命令、高级技能AI协议及等待定时动作完成的任务队列，保留现有物品/模组兼容。",
+      "description": "API伙伴本体0.3.43，增加扩展15购买平台指令入口，保留现有兼容。",
       "requires": [],
       "warning": "Forge1.20.1；客户端/服务端一起更新。在线AI仍需要用户配置自己的API。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.42-forge-mc1.20.1.jar",
-      "size": 299443,
-      "sha256": "8ba2494fbcd7d115c2b59b554fa75d7151c81abea36aee791fd4d415d7714c9a",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-2023-2026-skills-v0.3.42/easy-mc-friend-0.3.42-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.43-forge-mc1.20.1.jar",
+      "size": 299442,
+      "sha256": "4d05fcc6b7ceb8976c29fe65b2c7c48bb53bdea76e9ce731b028d09b3f7526ef",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-memes746-currency15-v0.3.43/easy-mc-friend-0.3.43-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -409,22 +409,22 @@
     {
       "id": "friend-extension-13",
       "name": "13 · 是不是梗王？",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "2023–2026公开投稿主题：746件物品、736个已核实投稿来源；手机搜索、收藏与成就领奖、伙伴自主使用。",
+      "description": "全部746件已有物品按原梗主题重新编写玩法，真实分享/食品/水瓶/验物/训练/位移/无声表演，移除无关答题、兑换和药水模板；保留ID与收藏。",
       "requires": [
         "friend-forge-1201"
       ],
       "warning": "双端安装；不是全网或视频内部所有细分梗全集。投稿年份与起源年份不同；无原音视频。",
       "type": "mod",
       "symbol": "◇",
-      "filename": "easy-friend-13-0.4.0-forge-mc1.20.1.jar",
-      "size": 1461433,
-      "sha256": "ae22fc1ee27eacb7cc5710ec9c647bce8a7c2ab507d86e2a63b925bc8b15ae33",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-2023-2026-skills-v0.3.42/easy-friend-13-0.4.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-13-0.5.0-forge-mc1.20.1.jar",
+      "size": 1477672,
+      "sha256": "b89ab88c8c1910265c5ef3e4fe0f6b5f48cf5567e049527791e70716f34ff85f",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-memes746-currency15-v0.3.43/easy-friend-13-0.5.0-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-14",
@@ -445,6 +445,26 @@
       "size": 70323,
       "sha256": "ceb0cfabd7743799b461c8e0f5197a834dddc859d55b961ce0bfa09ab94b40d8",
       "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-2023-2026-skills-v0.3.42/easy-friend-14-0.2.0-forge-mc1.20.1.jar"
+    },
+    {
+      "id": "friend-extension-15",
+      "name": "15 · 我不穷！",
+      "version": "0.1.0",
+      "minecraft": [
+        "1.20.1"
+      ],
+      "loader": "Forge",
+      "description": "我不穷！C币事件与成就奖励、原版/Mod默认物品购买、90%回收、多人寄售与限时拍卖、托管/冻结/退款/离线领取。",
+      "requires": [
+        "friend-forge-1201"
+      ],
+      "warning": "Forge1.20.1双端安装；单人仅购买/回收，多人可寄售/拍卖。默认价格可配置，不枚举任意NBT物品；拍卖需要房主/服务器运行。",
+      "type": "mod",
+      "symbol": "⌖",
+      "filename": "easy-friend-15-0.1.0-forge-mc1.20.1.jar",
+      "size": 59229,
+      "sha256": "d7d52714a881ca593bb7918c0c1a9943e6c39feb1fa12553bd1342c636be08a3",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-memes746-currency15-v0.3.43/easy-friend-15-0.1.0-forge-mc1.20.1.jar"
     }
   ]
 }
