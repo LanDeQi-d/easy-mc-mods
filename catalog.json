@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-memes746-currency15-v0.3.43",
-  "published": "2026-12-29",
+  "release": "friend-hb1-pro-v0.3.44",
+  "published": "2027-01-01",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.43",
+      "version": "0.3.44",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "API伙伴本体0.3.43，增加扩展15购买平台指令入口，保留现有兼容。",
+      "description": "HB 1 Pro伙伴手机：五伙伴槽位、唯一主要伙伴、独立/复制/共同API配置，应用桌面、截图相册备忘录、离线三款小游戏、独立AI聊天与4秒私信提示；保留扩展入口及原API伙伴功能。",
       "requires": [],
-      "warning": "Forge1.20.1；客户端/服务端一起更新。在线AI仍需要用户配置自己的API。",
+      "warning": "Forge1.20.1双端更新；内置手机不是Android，不支持APK；伙伴API按当前选择使用，原模组小游戏每玩家一局，第三方扩展多伙伴兼容仍需验证。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.43-forge-mc1.20.1.jar",
-      "size": 299442,
-      "sha256": "4d05fcc6b7ceb8976c29fe65b2c7c48bb53bdea76e9ce731b028d09b3f7526ef",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-memes746-currency15-v0.3.43/easy-mc-friend-0.3.43-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.44-forge-mc1.20.1.jar",
+      "size": 350473,
+      "sha256": "08a304c68986b680d157e2ae747b4a042df5b4ce395af7f5310d931be167205f",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-hb1-pro-v0.3.44/easy-mc-friend-0.3.44-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
