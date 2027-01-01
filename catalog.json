@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-hb-autonomy-v0.3.49",
+  "release": "friend-hb-teleport-v0.3.50",
   "published": "2027-01-01",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.49",
+      "version": "0.3.50",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "非选中伙伴可独立观察和行动，群聊支持定时主动发言；每个伙伴有独立聊天栏消息开关，非主要伙伴默认开、主要伙伴默认关；每个伙伴的皮肤独立，支持勾选批量召唤，最多五位同时在场；全部伙伴配置方式均有完整旧版设置板块，新建草稿与现有伙伴分别编辑；HB 1 Pro伙伴手机：五伙伴槽位、唯一主要伙伴、独立/复制/共同API配置，应用桌面、截图相册备忘录、离线三款小游戏、独立AI聊天、玩家私聊与伙伴群聊、群消息接收开关、本地绘画壁纸、独立图标、锁屏/控制中心/消息中心/上拉应用栏；保留扩展入口及原API伙伴功能。",
+      "description": "手机互动中心恢复“传送伙伴到身边”入口；非选中伙伴可独立观察和行动，群聊支持定时主动发言；每个伙伴有独立聊天栏消息开关，非主要伙伴默认开、主要伙伴默认关；每个伙伴的皮肤独立，支持勾选批量召唤，最多五位同时在场；全部伙伴配置方式均有完整旧版设置板块，新建草稿与现有伙伴分别编辑；HB 1 Pro伙伴手机：五伙伴槽位、唯一主要伙伴、独立/复制/共同API配置，应用桌面、截图相册备忘录、离线三款小游戏、独立AI聊天、玩家私聊与伙伴群聊、群消息接收开关、本地绘画壁纸、独立图标、锁屏/控制中心/消息中心/上拉应用栏；保留扩展入口及原API伙伴功能。",
       "requires": [],
       "warning": "Forge1.20.1双端更新；内置手机不是Android，不支持APK；原任务API按当前选择处理，群聊按主人本机串行调用，原模组小游戏每玩家一局，第三方扩展多伙伴兼容仍需验证。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.49-forge-mc1.20.1.jar",
-      "size": 418285,
-      "sha256": "27f68a0bbbec420fc8ee451845a4c1050d6384e6df470f4bc428f992e0374320",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-hb-autonomy-v0.3.49/easy-mc-friend-0.3.49-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.50-forge-mc1.20.1.jar",
+      "size": 418370,
+      "sha256": "5a9b603463a9fd13fccdf8f2fce70f061d46b276591a46fb7b3a9b0fc39fd53e",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-hb-teleport-v0.3.50/easy-mc-friend-0.3.50-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
