@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-ai-design-v0.3.53",
+  "release": "friend-long-projects-v0.3.54",
   "published": "2027-01-02",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.53",
+      "version": "0.3.54",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "主包伙伴提示词板块右上角新增介绍/AI编写，根据实际安装的适配扩展生成能力说明，支持复制给外部AI或用当前API生成提示词草稿；用户确认放入编辑框、保存后应用。保留完全自主连续控制与HB手机功能。",
+      "description": "完全自主新增服务端长任务：持续采集常见资源、真实材料和工具配方依赖链、5×5木屋墙顶与木门施工；检查实际背包和方块进度，调整站位并有限重试，手机暂停/继续/取消，重载不自动执行旧任务。保留HB 1 Pro与AI设计助手。",
       "requires": [],
-      "warning": "生成内容会发送需求、旧提示词及适配扩展名称，沿用当前配置的API和发送同意；模型生成不等于新增游戏能力，仍受实际代码、模式及服务器规则限制。",
+      "warning": "目前为基础原版资源和固定木屋蓝图，附近须有可安全到达的材料与平整干燥施工地；不支持任意建筑、所有机器配方或无限探索。无材料/空间/权限/路径会暂停。仍是服务端实体，不是独立MC客户端。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.53-forge-mc1.20.1.jar",
-      "size": 461497,
-      "sha256": "2d96e9823b3fdf25aa03b5ba3f41d7ef0b33e4b5cd670c19b00264f05a1a44b4",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-ai-design-v0.3.53/easy-mc-friend-0.3.53-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.54-forge-mc1.20.1.jar",
+      "size": 483465,
+      "sha256": "2016b0292e9b52b7669c45f075d37ca14f5a59758d5c44bfe34b9b2ba5cb6fba",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-long-projects-v0.3.54/easy-mc-friend-0.3.54-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
