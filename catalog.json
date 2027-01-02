@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-hb-direct-control-v0.3.52",
+  "release": "friend-ai-design-v0.3.53",
   "published": "2027-01-02",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.52",
+      "version": "0.3.53",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "完全自主新增20tick/s本地持续输入：按方向移动、疾跑、蹲伏、跳跃、调整视角、准星攻击/采集和真实右键；当前计划结束前可预先准备下一段，成功后衔接，失败/暂停/关模式释放输入并丢弃续接；保留HB 1 Pro五伙伴、群聊@与其他功能。",
+      "description": "主包伙伴提示词板块右上角新增介绍/AI编写，根据实际安装的适配扩展生成能力说明，支持复制给外部AI或用当前API生成提示词草稿；用户确认放入编辑框、保存后应用。保留完全自主连续控制与HB手机功能。",
       "requires": [],
-      "warning": "仍为服务端伙伴实体，不是独立登录的MC客户端。专用模组GUI、持续蓄力武器及全部玩家机制未覆盖。API网络延迟和用户的调用间隔/额度仍影响决策，不承诺真人水平。",
+      "warning": "生成内容会发送需求、旧提示词及适配扩展名称，沿用当前配置的API和发送同意；模型生成不等于新增游戏能力，仍受实际代码、模式及服务器规则限制。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.52-forge-mc1.20.1.jar",
-      "size": 450254,
-      "sha256": "c5feb9b38d711ff1691feb279a836ff5da0de9e4e7b8c783a1663b3f93df606c",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-hb-direct-control-v0.3.52/easy-mc-friend-0.3.52-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.53-forge-mc1.20.1.jar",
+      "size": 461497,
+      "sha256": "2d96e9823b3fdf25aa03b5ba3f41d7ef0b33e4b5cd670c19b00264f05a1a44b4",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-ai-design-v0.3.53/easy-mc-friend-0.3.53-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
@@ -429,22 +429,22 @@
     {
       "id": "friend-extension-14",
       "name": "14 · 这技能有劲",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "这技能有劲：自己/伙伴技能、伤害与CD、高级范围/多段/消耗/条件，以及14关节关键帧和.ezskill文件。",
+      "description": "这技能有劲：设计器右上角介绍/AI制作；需求生成技能草稿、可复制完整格式到外部AI、粘贴JSON校验、预览并放入设计器手动保存；保留高级技能、14关节关键帧和.ezskill导入导出。",
       "requires": [
         "friend-forge-1201"
       ],
-      "warning": "主包0.3.41+；双端安装。14关节针对原版PlayerModel，不保证第三方替换渲染器兼容；文件不是加密，不执行脚本。",
+      "warning": "需要匹配的Forge主包。使用当前伙伴API与额度，先校验预览再手动保存；AI仅能组合已有技能能力，不能运行脚本或新增未实现机制。",
       "type": "mod",
       "symbol": "⌖",
-      "filename": "easy-friend-14-0.2.0-forge-mc1.20.1.jar",
-      "size": 70323,
-      "sha256": "ceb0cfabd7743799b461c8e0f5197a834dddc859d55b961ce0bfa09ab94b40d8",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-2023-2026-skills-v0.3.42/easy-friend-14-0.2.0-forge-mc1.20.1.jar"
+      "filename": "easy-friend-14-0.2.1-forge-mc1.20.1.jar",
+      "size": 83355,
+      "sha256": "7f695ffbef275e6767ad4a3438f37c97f8a9fd199d67b682fbf83f2f8dfac268",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-ai-design-v0.3.53/easy-friend-14-0.2.1-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-15",
