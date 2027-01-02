@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-hb-teleport-v0.3.50",
-  "published": "2027-01-01",
+  "release": "friend-hb-continuity-v0.3.51",
+  "published": "2027-01-02",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.50",
+      "version": "0.3.51",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "手机互动中心恢复“传送伙伴到身边”入口；非选中伙伴可独立观察和行动，群聊支持定时主动发言；每个伙伴有独立聊天栏消息开关，非主要伙伴默认开、主要伙伴默认关；每个伙伴的皮肤独立，支持勾选批量召唤，最多五位同时在场；全部伙伴配置方式均有完整旧版设置板块，新建草稿与现有伙伴分别编辑；HB 1 Pro伙伴手机：五伙伴槽位、唯一主要伙伴、独立/复制/共同API配置，应用桌面、截图相册备忘录、离线三款小游戏、独立AI聊天、玩家私聊与伙伴群聊、群消息接收开关、本地绘画壁纸、独立图标、锁屏/控制中心/消息中心/上拉应用栏；保留扩展入口及原API伙伴功能。",
+      "description": "HB 1 Pro 群聊支持玩家和伙伴互相@，成员选择和重名消歧，@连续回复限制默认开启且由各自主人才可管理；群聊记忆按入群伙伴隔离；iMessage风格消息气泡；对应伙伴头顶蓝色思考状态；动作衔接与容器装备改善；伙伴自己的成就身份与床重生点，按主人投票跳夜；明确玩家指令沿用实际权限。",
       "requires": [],
-      "warning": "Forge1.20.1双端更新；内置手机不是Android，不支持APK；原任务API按当前选择处理，群聊按主人本机串行调用，原模组小游戏每玩家一局，第三方扩展多伙伴兼容仍需验证。",
+      "warning": "Forge1.20.1双端更新。完全自主由游戏内适配动作驱动，不是独立键鼠客户端。成就目前覆盖接入的原版物品/交互判定，不保证全部成就或第三方模组GUI。关闭@连续回复限制可能持续消耗API额度，原每小时调用设置仍有效。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.50-forge-mc1.20.1.jar",
-      "size": 418370,
-      "sha256": "5a9b603463a9fd13fccdf8f2fce70f061d46b276591a46fb7b3a9b0fc39fd53e",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-hb-teleport-v0.3.50/easy-mc-friend-0.3.50-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.51-forge-mc1.20.1.jar",
+      "size": 441290,
+      "sha256": "7cdfb9f87be20bba4a617e4f50c06e1901a5746adc00c53c15911c4250b0f268",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-hb-continuity-v0.3.51/easy-mc-friend-0.3.51-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
