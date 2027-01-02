@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "LanDeQi-d/easy-mc-mods",
-  "release": "friend-hb-continuity-v0.3.51",
+  "release": "friend-hb-direct-control-v0.3.52",
   "published": "2027-01-02",
   "entries": [
     {
       "id": "friend-forge-1201",
       "name": "easy MC Friend",
-      "version": "0.3.51",
+      "version": "0.3.52",
       "minecraft": [
         "1.20.1"
       ],
       "loader": "Forge",
-      "description": "HB 1 Pro 群聊支持玩家和伙伴互相@，成员选择和重名消歧，@连续回复限制默认开启且由各自主人才可管理；群聊记忆按入群伙伴隔离；iMessage风格消息气泡；对应伙伴头顶蓝色思考状态；动作衔接与容器装备改善；伙伴自己的成就身份与床重生点，按主人投票跳夜；明确玩家指令沿用实际权限。",
+      "description": "完全自主新增20tick/s本地持续输入：按方向移动、疾跑、蹲伏、跳跃、调整视角、准星攻击/采集和真实右键；当前计划结束前可预先准备下一段，成功后衔接，失败/暂停/关模式释放输入并丢弃续接；保留HB 1 Pro五伙伴、群聊@与其他功能。",
       "requires": [],
-      "warning": "Forge1.20.1双端更新。完全自主由游戏内适配动作驱动，不是独立键鼠客户端。成就目前覆盖接入的原版物品/交互判定，不保证全部成就或第三方模组GUI。关闭@连续回复限制可能持续消耗API额度，原每小时调用设置仍有效。",
+      "warning": "仍为服务端伙伴实体，不是独立登录的MC客户端。专用模组GUI、持续蓄力武器及全部玩家机制未覆盖。API网络延迟和用户的调用间隔/额度仍影响决策，不承诺真人水平。",
       "type": "mod",
       "symbol": "✦",
-      "filename": "easy-mc-friend-0.3.51-forge-mc1.20.1.jar",
-      "size": 441290,
-      "sha256": "7cdfb9f87be20bba4a617e4f50c06e1901a5746adc00c53c15911c4250b0f268",
-      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-hb-continuity-v0.3.51/easy-mc-friend-0.3.51-forge-mc1.20.1.jar"
+      "filename": "easy-mc-friend-0.3.52-forge-mc1.20.1.jar",
+      "size": 450254,
+      "sha256": "c5feb9b38d711ff1691feb279a836ff5da0de9e4e7b8c783a1663b3f93df606c",
+      "url": "https://github.com/LanDeQi-d/easy-mc-mods/releases/download/friend-hb-direct-control-v0.3.52/easy-mc-friend-0.3.52-forge-mc1.20.1.jar"
     },
     {
       "id": "friend-extension-01",
